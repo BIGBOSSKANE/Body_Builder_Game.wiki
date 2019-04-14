@@ -1,12 +1,12 @@
 # Bodybuilders
-**Overview**
+### Overview
 Bodybuilders is a 2D sidescrolling puzzle-platformer in which the character plays a robot head that can attach and detach itself from a variety of torsos and legs scattered throughout the levels. Each part has its own unique abilities that are either necessary or optimal for the completion of each level, requiring the player to improvise and optimise their way through the game.
 
-**Narrative**
+### Narrative
 Many centuries into the future, humanity has found a way to upload their consciousness into machines and has been living in these forms for many years now. Unfortunately, a virus (the main villain) has begun to take over, spreading from a central hub with the intent on corrupting and enslaving all of robotkind. You play as one of the few robots that has been able to escape the corruption up until now (running on hardware that is much harder to corrupt). You must travel through the overgrown ruins of civilisation's now neglected cities, overcoming the threat of possessed or insane machines in their facilities, and strike down the root of the corruption.
 The problem is that your body was damaged during the spread of the corruption, and you will have to scavenge for a variety of parts that allow you to advance through different challenges and puzzles, swapping them out as you go. Adapt, Improvise and Overcome.
 
-**Our Design Pillars**
+### Our Design Pillars
 • Adapt, Improvise and Overcome
 • Linear levels and learning
 • Modular construction and deconstruction of the player character ingame
