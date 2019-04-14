@@ -10,7 +10,7 @@ The player loses if they fall down through the bottom of the screen off of a led
 <br>
 <br>
 
-**Other Rules**<br>
+**Other Rules**
 * The player controls the robot's head, and any parts attached to it. This means that the camera will follow the head, and once they detach from a piece, it will become inanimate.<br>
 * In the first level, the player starts with just a head, but in every level afterwards, they keep their part loadout from the previous level. (Alternatively, they always start as just a head, or we provide them with a custom loadout). <br>
 * Every level will contain all of the parts the player needs to win <br>
