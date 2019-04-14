@@ -29,8 +29,7 @@ Your head is capable of adhering to and rolling along any surface whilst not att
 Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This outer hitbox managed collisions but doesn't damage you, the only way to take damage is to have the central hitbox (the size of your head) take damage. This holds your central (primary) hitbox above the ground and allows you to traverse spikey floor.<br>
 
 ### Arms
-With just arms and a head, your character can now jump 2/5 the height of what you could with legs
-Most arms have active abilities controlled using the mouse pointer and left click button.
+With just arms and a head, your character can now jump 2/5 the height of what you could with legs. Most arms allow you to pick up and carry a box by standing next to it and pressing the "Left Mouse Button", pressing it once more to drop it. Most arms also allow you to climb on surfaces with handholds, including both walls and ceilings. When equipped with arms that have an active ability, and whilst away from a box, you can aim using the cursor relative to the character controller, and use that ability by pressing the "Left Mouse Button".
 
 Basic
 Can be used to pick things up, and hold on to surfaces with rungs (walls with ladders or ceilings with handholds).
