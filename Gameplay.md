@@ -24,8 +24,7 @@ As just a head, your character rolls around, gathering speed up to a certain lim
 **Scaler Augment**
 Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
 
-
-ARMS
+### ARMS
 Most arms have active abilities controlled using the mouse pointer and left click button.
 
 Basic
