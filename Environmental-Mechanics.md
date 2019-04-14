@@ -1,6 +1,6 @@
 # Environmental Mechanics
 **Structures**<br>
-As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on.<br>
+As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
 
 **Button**<br>
 .<br>
