@@ -21,22 +21,22 @@ These blocks of the ground look cracked and broken. The player can use the Groun
 These scraps of metal attract Gyre robots, they are produced by destroyed enemy robots.<br>
 
 **Electrified Ground**<br>
-This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will isntantly kill the player, even if they are rolling over it with the Spear Augment for their head.<br>
+This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head.<br>
 
 **Fans**<br>
-.<br>
+These spawn air current projectiles that move perpendicular to the motion of the fan's blades. The air currents will push debris, the player and cubes forcefully in the direction they are travelling, by an amount greater than gravity.<br>
 
 **Gates**<br>
-.<br>
+These doors only open once activated by a button or energy cell.<br>
 
 **Grapple Tether Points**<br>
-.<br>
+These dots provide targets for the Grappler Arms to fire their tether shot at. Once tethered, the player can swing from these.<br>
 
 **Handholds**<br>
 These allow the player character to climb walls .<br>
 
 **Moving Platforms (single platforms to chunks)**<br>
-These platforms move back and forth along a path laid-out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level.<br>
+These platforms move back and forth along a path laid out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level.<br>
 
 **Power Cells**<br>
 These batteries require powerful beams of energy to be charged. Once charged, they act as buttons that are always activated. The only way to source the energy to charge them is from the beam attack of a Banshee.<br>
