@@ -8,7 +8,8 @@ These mounted robot turrets constantly aim towards the player with a red laser. 
 **Gyre**<br>
 
 <rb>
-![](https://www.mariowiki.com/images/1/1a/Topmaniac.png)<rb>
+![](https://www.mariowiki.com/images/1/1a/Topmaniac.png)
+<rb>
 
 ### Minibosses
 These enemies are not as common, and often have an area of the level custom-built for them. The player must defeat a miniboss before they can proceed.<br>
