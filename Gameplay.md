@@ -26,7 +26,7 @@ As just a head, your character rolls around, gathering speed up to a certain lim
 Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
 
 **Spear Augment**<br>
-Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This holds your central (primary) hitbox above the ground, and allows you to traverse spikey floor.
+Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This holds your central (primary) hitbox above the ground, and allows you to traverse spikey floor.<br>
 
 ### Arms
 
