@@ -24,7 +24,7 @@ The player loses if they fall down through the bottom of the screen off of a led
 * You only have 1 jump typically, which is consumed by jumping or detaching parts, after using all of your jumps, they only replenish once you land on the ground again.<br>
 * Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 
-### HEAD
+### Head
 As just a head, your character rolls around, gathering speed up to a certain limit. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority.
 
 You cannot replace your head in the game, but potentially later in development, we can add modifications.
@@ -35,7 +35,7 @@ Your head is capable of adhering to and rolling along any surface whilst not att
 **Spear Augment**
 Instead of jumping, you can now
 
-### ARMS
+### Arms
 
 Most arms have active abilities controlled using the mouse pointer and left click button.
 
@@ -54,7 +54,7 @@ Allows you to create a circular forcefield around you for a short time. While th
 Cannon
 Allows you to charge and fire projectiles, with a short distance aiming indicator. Projectiles are unaffected by gravity and can be used to temporarily activate buttons, or kill enemies.
 
-LEGS
+### Legs
 So far, many recommendations for leg powers have been passive abilities. It may be a good idea to keep up this trend to keep the control scheme simple and consistent.
 
 Vaulter's Greaves
