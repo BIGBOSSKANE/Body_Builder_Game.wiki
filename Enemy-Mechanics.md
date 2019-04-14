@@ -31,7 +31,6 @@ This robot is in control of the underground facility that the player begins in. 
 **Train**<br>
 This boss is in control of the transport district. The fight will take place on the back of the train, which is built like a level, with its own obstacles and enemies. At the end of every few carriages, an energy cell can be powered up to detach the previous carriages. The last few carriages have no enemies but do have obstacles that the train is travelling past, that the player must dodge. On the final carriage, <br>
 
-
 **Blade**<br>
 In control of the sawmill district. This bossfight occurs in an encolsed room, with walls that have a variety of vertical, horizontal and diagonal walls at irregular intervals. It will float in the middle of the arena, and then fly towards the player. If the player dodges it, it will then continually bounce off of the walls it collides with for 15 seconds, getting faster over time, and then eventually embed itself in a wall, allowing the player to shoot at it and damage it. This will occur 3 times before the player can finally destroy it. If the blade collides with a player, it kills them instantly.<br>
 
