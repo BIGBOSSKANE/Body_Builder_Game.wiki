@@ -13,7 +13,7 @@ The player loses if they fall down through the bottom of the screen off of a led
 * The player will only be able to have one of each part equipped (one head, one pair of arms, and one pair of legs). If they come into contact with a new part, it swaps with the old one they had equipped (if any).<br>
 * The number of parts you have increases your overall character height, limiting the areas you can fit into.<br>
 
-# Mechanics
+# Player Mechanics
 ### Basic Controls and Movement
 * You control character movement using "A" to move left, "D" to move right and "W" to jump.<br>
 * Press "Spacebar" to detach a part and jump.<br>
