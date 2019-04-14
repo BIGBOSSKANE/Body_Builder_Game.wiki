@@ -1,6 +1,6 @@
 # Rules
 **Win Condition**<br>
-The player must either defeat the boss and the end of each facility, or reach the end of the level. The end of the level is indicated by an elevator platform, or a well lit area which the camera stops moving towards (forcing the player to walk off the right side of the screen to provide a sense of completion). The player doesn't need to have any parts other than their head to win.
+The player must either defeat the boss and the end of each facility or reach the end of the level. The end of each level is indicated by an elevator platform or a well lit area which the camera stops moving towards (forcing the player to walk off the right side of the screen to provide a sense of completion). The player doesn't need to have any parts other than their head to win.
 <br>
 <br>
 
@@ -15,7 +15,6 @@ The player loses if they fall down through the bottom of the screen off of a led
 * In the first level, the player starts with just a head, but in every level afterwards, they keep their part loadout from the previous level. (Alternatively, they always start as just a head, or we provide them with a custom loadout). <br>
 * Every level will contain all of the parts the player needs to win <br>
 * The player will only be able to have one of each part equipped (one head, one torso, and one pair of legs). If they come into contact with a new part, it swaps with the old one they had equipped (if any). <br>
-<br>
 <br>
 
 # Mechanics
@@ -45,4 +44,4 @@ Frog-like legs that allow the player to jump much higher than they would usually
 Potentially, the player also bounces whenever they hit the ground, with some horizontal randomness applied to the jump, giving them a sense of powerful motion but unsteady control (like a pogo stick). If this is the case, the player would only be able to jump higher by timing their jump within a very short period of them hitting the ground.
 
 Groundbreakers
-If you have fallen further than your max jump height, these legs combine to form a spinning drill bit that can destroy damaged floor blocks. This makes destroying such blocks a challenge of getting up to a vantage point. Once you have landed (on non-damaged ground, as you just pass through damaged blocks), the legs spin back out and become normal again.
+If you have fallen further than your max jump height, these legs combine to form a spinning drill bit that can destroy damaged floor blocks. This makes destroying such blocks a challenge of getting up to a vantage point. Once you have landed (on the non-damaged ground, as you just pass through damaged blocks), the legs spin back out and become normal again.
