@@ -33,16 +33,16 @@ This ground has exposed cables with visible lightning arcing across it. Coming i
 .<br>
 
 **Handholds**<br>
-.<br>
+These allow the player character to climb walls .<br>
 
 **Moving Platforms (single platforms to chunks)**<br>
-.<br>
+These platforms move back and forth along a path laid-out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level.<br>
 
 **Power Cells**<br>
-.<br>
+These batteries require powerful beams of energy to be charged. Once charged, they act as buttons that are always activated. The only way to source the energy to charge them is from the beam attack of a Banshee.<br>
 
 **Sawblades**<br>
-.<br>
+These blades move back and forwards along a path defined by a groove. If the player comes in contact with a saw blade, they will be killed.<br>
 
 **Spike Pit**<br>
 A pit of exposed spikes that will kill the player on contact. Dropping a crate onto the spikes can create a platform. Alternatively, rolling over it with the head's Spear Augment will also allow the player to pass unharmed..<br>
