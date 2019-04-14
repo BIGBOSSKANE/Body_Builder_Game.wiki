@@ -25,15 +25,13 @@ The player loses if they fall down through the bottom of the screen off of a led
 * Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 
 ### Head
-As just a head, your character rolls around, gathering speed up to a certain limit. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority.
-
-You cannot replace your head in the game, but potentially later in development, we can add modifications.
+As just a head, your character rolls around, gathering speed up to a certain limit. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority (that is, it will always snap above the position of any torso or legs it comes in contact with, rather than the legs or torso snapping to the head). You cannot replace your head in the game, but potentially later in development, we can add modifications.
 
 **Scaler Augment**
 Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
 
 **Spear Augment**
-Instead of jumping, you can now
+Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This holds your central (primary) hitbox above the ground, and allows you to traverse spikey floor.
 
 ### Arms
 
