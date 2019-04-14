@@ -15,14 +15,16 @@ The player loses if they fall down through the bottom of the screen off of a led
 * In the first level, the player starts with just a head, but in every level afterwards, they keep their part loadout from the previous level. (Alternatively, they always start as just a head, or we provide them with a custom loadout). <br>
 * Every level will contain all of the parts the player needs to win <br>
 * The player will only be able to have one of each part equipped (one head, one torso, and one pair of legs). If they come into contact with a new part, it swaps with the old one they had equipped (if any). <br>
+<br>
 
 # Mechanics
 ### Basic Controls and Movement
 * You control character movement using "A" to move left, "D" to move right and "W" to jump.<br>
 * Press "Spacebar" to detach a part and jump.<br>
 * You only have 1 jump typically, which is consumed by jumping or detaching parts, after using all of your jumps, they only replenish once you land on the ground again.<br>
+* Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 
-### The Head
+### HEAD
 As just a head, your character rolls around, gathering speed up to a certain limit. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority.
 
 You cannot replace your head in the game, but potentially later in development, we can add modifications.
