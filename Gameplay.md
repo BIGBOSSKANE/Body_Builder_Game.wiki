@@ -18,6 +18,13 @@ The player loses if they fall down through the bottom of the screen off of a led
 <br>
 
 # Mechanics
+### The Head
+As just a head, your character rolls around, gathering speed up to a certain limit. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. You cannot replace your head in the game, but potentially later in development, we can add modifications
+
+**Scaler Augment**
+Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
+
+
 ARMS
 Most arms have active abilities controlled using the mouse pointer and left click button.
 
