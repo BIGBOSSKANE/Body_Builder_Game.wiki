@@ -1,5 +1,5 @@
 # Rules
-### Win Condition**
+### Win Condition
 The player must either defeat the boss and the end of each facility or reach the end of the level. The end of each level is indicated by an elevator platform or a well lit area which the camera stops moving towards (forcing the player to walk off the right side of the screen to provide a sense of completion). The player doesn't need to have any parts other than their head to win.
 <br>
 <br>
