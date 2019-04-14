@@ -8,17 +8,17 @@ Walls
 Diagonals
 
 
-
+Button
+Cube
+Damaged Floor
+Debris
 Electrified Ground
+Elevator
+Fans
+Gates
+Grapple Tether Points
+Handholds
+Moving Platforms (single platforms to chunks)
+Power Cells
 Sawblades
 Spike Pit
-Moving platforms (single platforms to chunks)
-Handholds
-Fans
-Buttons
-Power Cells
-Gates
-Damaged Floor
-Elevator
-Grapple Tether Points
-Cubes
