@@ -1,4 +1,4 @@
-****Bodybuilders****
+# Bodybuilders
 **Overview**
 Bodybuilders is a 2D sidescrolling puzzle-platformer in which the character plays a robot head that can attach and detach itself from a variety of torsos and legs scattered throughout the levels. Each part has its own unique abilities that are either necessary or optimal for the completion of each level, requiring the player to improvise and optimise their way through the game.
 
