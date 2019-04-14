@@ -20,7 +20,7 @@ The player loses if they fall down through the bottom of the screen off of a led
 * Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 
 ### Head
-As just a head, your character rolls around, gathering speed up to a certain limit. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority (that is, it will always snap above the position of any torso or legs it comes in contact with, rather than the legs or torso snapping to the head). You cannot replace your head in the game, but potentially later in development, we can add modifications.
+As just a head, your character rolls around, gathering speed up to a certain limit. You are the smallest form you can be, allowing you to traverse tight spaces. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority (that is, it will always snap above the position of any torso or legs it comes in contact with, rather than the legs or torso snapping to the head). You cannot replace your head in the game, but potentially later in development, we can add modifications.
 
 **Scaler Augment**<br>
 Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
@@ -29,9 +29,10 @@ Your head is capable of adhering to and rolling along any surface whilst not att
 Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This outer hitbox managed collisions but doesn't damage you, the only way to take damage is to have the central hitbox (the size of your head) take damage. This holds your central (primary) hitbox above the ground and allows you to traverse spikey floor.<br>
 
 ### Arms
-With just arms and a head, your character can now jump 2/5 the height of what you could with legs. Most arms allow you to pick up and carry a box by standing next to it and pressing the "Left Mouse Button", pressing it once more to drop it. Most arms also allow you to climb on surfaces with handholds, including both walls and ceilings. When equipped with arms that have an active ability, and whilst away from a box, you can aim using the cursor relative to the character controller, and use that ability by pressing the "Left Mouse Button".
+With just arms and a head, your character can now jump 2/5 the height of what you could with legs, but you are shorter than if you also had legs. Most arms allow you to pick up and carry a box by standing next to it and pressing the "Left Mouse Button", pressing it once more to drop it. Most arms also allow you to climb on surfaces with handholds, including both walls and ceilings. When equipped with arms that have an active ability, and whilst away from a box, you can aim using the cursor relative to the character controller, and use that ability by pressing the "Left Mouse Button".
 
 **Basic**<br>
+These arms have no special ability, they can only be used to pick things up
 Can be used to pick things up, and hold on to surfaces with rungs (walls with ladders or ceilings with handholds).<br>
 
 **Artillery**<br>
