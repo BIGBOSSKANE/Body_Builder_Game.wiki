@@ -19,11 +19,16 @@ These robots are stationed throughout the districts as cleaners, and are deploye
 ### Minibosses
 These enemies are not as common, and often have an area of the level custom-built for them. The player must defeat a miniboss before they can proceed.<br>
 
-**Afterburners**<br>
-While these<rb>
+**Artillery**<br>
+This robot is like a Banshee with spider legs, that can move along the ground to follow the player whilst aiming a laser at them. It will also fire three missiles into the air every ten seconds, which will then strike three sepearately telegraphed areas directly downwards from the top of the screen. Each shot will kill the player instantly. The only way to kill an artillery is to platform above it to dodge the laser, while avoiding the missiles, and then use Cannon arms or Groundbreaker legs to hit it whilst the laser is on cooldown.<rb>
 
 ### Bosses
 One of each of these powerful enemies resides in each district of the overworld. They may appear from time to time throughout the levels in their district but will be unkillable, until the final confrontation at the end of the district's final level, in which the player must destroy the boss to complete the district.<br>
 
 **Lift**<br>
 .<br>
+
+**Blade**<br>
+In control of the sawmill district. This bossfight occurs in an encolsed room, with walls that have a variety of vertical, horizontal and diagonal walls at irregular intervals. It will float in the middle of the arena, and then fly towards the player. If the player dodges it, it will then continually bounce off of the walls it collides with for 15 seconds, getting faster and faster, and then eventually embed itself in a wall, allowing the player to shoot at it and damage it. This wil occur 3 times before the player can finally destroy it. If the blade collides with a player, it kills them instantly.<br>
+
+**Walking Fortress**<br>
