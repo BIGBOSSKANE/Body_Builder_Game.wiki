@@ -3,19 +3,25 @@
 As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
 
 **Button**<br>
-.<br>
+These activate or deactivate adjacent mechanisms and hazards (Cables, Conveyor Belts, Electrified Ground, Fans, Gates, Moving Platforms and Sawblades). They most often appear flat to the ground and can be held down by the weight of the player character, their detached parts, a cube, or temporarily activated by fire from the Cannon Arms.<br>
+
+**Cable**<br>
+Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
+
+**Conveyor Belt**<br>
+Moves debris, enemies, the player character and cubes in the direction that the conveyor belt spins.<br>
 
 **Cube**<br>
-.<br>
+These boxes can be picked up, carried, and dropped by a player character with arms. They can be used to hold down buttons, or as small platforms from which to jump.<br>
 
 **Damaged Floor**<br>
-.<br>
+These blocks of the ground look cracked and broken. The player can use the Ground Breaker legs or a Banshee beam to destroy it.<br>
 
 **Debris**<br>
-.<br>
+These scraps of metal attract Gyre robots, they are produced by destroyed enemy robots.<br>
 
 **Electrified Ground**<br>
-.<br>
+This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will isntantly kill the player, even if they are rolling over it with the Spear Augment for their head.<br>
 
 **Fans**<br>
 .<br>
@@ -39,4 +45,4 @@ As either flat or diagonal ground, or walls, this is the surface that the player
 .<br>
 
 **Spike Pit**<br>
-.<br>
+A pit of exposed spikes that will kill the player on contact. Dropping a crate onto the spikes can create a platform. Alternatively, rolling over it with the head's Spear Augment will also allow the player to pass unharmed..<br>
