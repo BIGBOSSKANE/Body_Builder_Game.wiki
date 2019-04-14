@@ -1,13 +1,6 @@
- # Environmental Mechanics
-
-
-Ground
-
-Walls
-
-Diagonals
-
-
+# Environmental Mechanics
+**Structures**<br>
+As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on.<br>
 
 **Button**<br>
 .<br>
