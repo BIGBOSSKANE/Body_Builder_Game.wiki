@@ -16,11 +16,15 @@ These spinning top robots are low to the ground, have sawblade edges which will 
 These robots are stationed throughout the districts as cleaners, and are deployed from cleaning modules throughout the level. If debris falls near a cleaning module, it will begin to deploy Gyres continuously. If debris falls near a Gyre, it will change its course to move towards the debris. The player can kill a Gyre by shooting its top with the Cannon arms or jumping on them with Groundbreaker legs.
 <rb>
 
+___
+
 ### Minibosses
 These enemies are not as common, and often have an area of the level custom-built for them. The player must defeat a miniboss before they can proceed.<br>
 
 **Artillery**<br>
 This robot is like a Banshee with spider legs, that can move along the ground to follow the player whilst aiming a laser at them. It will also fire three missiles into the air every ten seconds, which will then strike three sepearately telegraphed areas directly downwards from the top of the screen. Each shot will kill the player instantly. The only way to kill an artillery is to platform above it to dodge the laser, while avoiding the missiles, and then use Cannon arms or Groundbreaker legs to hit it whilst the laser is on cooldown.<rb>
+
+___
 
 ### Bosses
 One of each of these powerful enemies resides in each district of the overworld. They may appear from time to time throughout the levels in their district but will be unkillable, until the final confrontation at the end of the district's final level, in which the player must destroy the boss to complete the district.<br>
