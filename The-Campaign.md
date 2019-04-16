@@ -17,7 +17,8 @@ District 2 - The Lumberfall District:
 
 District 3 - The Forgelands:
 (Energy Production, Robot Production)
-* Levels here
+* Levels here have many mechanical elements and introduce players to power cells and banshees (laser robots)
+* Moving through puzzles will have the time pressure of rising lava levels, and rotating clockwork gears.
 
 District 4 - The Underside
 (Connective network of underground magnetic trains)
