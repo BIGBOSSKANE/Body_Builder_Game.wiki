@@ -1,4 +1,4 @@
-Here is just an idea of an overall campaign we could attempt to make a start towards. This would obviously be a lot of work, so we would likely pick just a couple of districts to complete.
+Here is just an idea of an overall campaign we could attempt to make a start towards. This would obviously be a lot of work, so we would likely pick just a couple of districts (or even just one) to complete.
 
 As the player moves further into the dominion of the Corrupt AI/Virus, each district must have a purpose in providing for the needs and desires of the villain. Each boss AI will communicate to the player throughout the levels within its district, broadcasting its voice through loudspeakers, or hacking into screens throughout the location.
 
