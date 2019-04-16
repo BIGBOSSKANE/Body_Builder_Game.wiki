@@ -1,0 +1,35 @@
+As the player moves further into the dominion of the Corrupt AI/Virus, each district must have a purpose in providing for the needs and desires of the villain.
+
+Level Sequence:
+
+District 1 - The City Outskirts:
+(This area is beyond the governance of the AI, but is still under the effects of its corruption, and is in a state of neglect).
+
+
+District 2 - The Sawmills:
+(Expansion and Energy Production)
+
+
+District 3 - The Furnaces/Forge:
+(Energy Production, Robot Production)
+
+
+District 4 - The Underside
+(Connective network of underground magnetic trains)
+
+
+District 5 - The Hydroplant
+(Energy production and damaging wave management on the shores of the main city)
+
+
+District 6 - Skylines
+(The main city, patrolled by the possessed hordes of the AI)
+The player will need to stick to the rooftops to have any chance of passing through safely, to the space elevator in the city's centre.
+
+
+District 7 - The Pillar of Ascension (space elevator)
+The space elevator, connecting the AI's orbital platform to the world.
+
+
+District 8 - Zenith
+The orbital platform on which the AI resides.
