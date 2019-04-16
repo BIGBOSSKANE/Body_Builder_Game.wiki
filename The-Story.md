@@ -13,7 +13,7 @@ District 2 - The Sawmills:
 (Expansion and Energy Production)
 * Here the player will be introduced to more dangerous environmental hazards to avoid whilst solving puzzles
 * Players can be introduced to the fact that enemies can be killed using environmental hazards
-* The boss of this location
+* The boss of this location could be Cleaver, a hovering drone with a huge inbuilt circular saw.
 
 District 3 - The Furnaces/Forge:
 (Energy Production, Robot Production)
