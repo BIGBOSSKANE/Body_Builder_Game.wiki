@@ -1,6 +1,6 @@
-Here is just an idea of over
+Here is just an idea of an overall campaign we could attempt to make a start towards. This would obviously be a lot of work, so we would likely pick just a couple of districts to complete.
 
-As the player moves further into the dominion of the Corrupt AI/Virus, each district must have a purpose in providing for the needs and desires of the villain.
+As the player moves further into the dominion of the Corrupt AI/Virus, each district must have a purpose in providing for the needs and desires of the villain. Each boss AI will communicate to the player throughout the levels within its district, broadcasting its voice through loudspeakers, or hacking into screens throughout the location.
 
 Level Sequence:
 
@@ -32,12 +32,14 @@ Colour Scheme: Dark Grey, Orange, Silver
 District 4 - The Underside
 Colour Scheme: Black, Blue, Green
 (Connective network of underground magnetic trains)
-
+* The player must navigate their way through a more maze-like level of purposefully built train tunnels and stations, as well as neglected areas that have collapsed into large chasms. Their overall goal will be to get a train in the depths of the Underside working to take them to the capital, beneath the Corruptions network of transport.
+* The player will have to platform through long stretches of the railway tunnel, using ledges and timing to avoid frequent trains leaving the capital to spread the Corruption's influence further.
+* The final boss will be a sentient train, and the player will have to run along its roof, fighting enemies on the carriages and dodging low-hanging terrain to reach the front cabin, which will have its own automated weapon defences. Upon disabling these defences, the player can proceed.
 
 District 5 - The Hydroplant
 Colour Scheme: Blue, Grey
 (Energy production and damaging wave management on the shores of the main city)
-
+* 
 
 District 6 - Skylines
 Colour Scheme: Purple (Dusk), Dark Grey, Yellow
