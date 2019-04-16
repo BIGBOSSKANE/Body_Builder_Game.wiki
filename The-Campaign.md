@@ -31,8 +31,9 @@ Colour Scheme: Dark Grey, Orange, Silver
 
 District 4 - The Underside
 Colour Scheme: Black, Blue, Green
-(Connective network of underground magnetic trains)
+(Connective network of underground magnetic trains and mining facilities)
 * The player must navigate their way through a more maze-like level of purposefully built train tunnels and stations, as well as neglected areas that have collapsed into large chasms. Their overall goal will be to get a train in the depths of the Underside working to take them to the capital, beneath the Corruptions network of transport.
+* You get the drill legs here as well and use them to dig deeper through the level.
 * The player will have to platform through long stretches of the railway tunnel, using ledges and timing to avoid frequent trains leaving the capital to spread the Corruption's influence further.
 * The final boss will be a sentient train, and the player will have to run along its roof, fighting enemies on the carriages and dodging low-hanging terrain to reach the front cabin, which will have its own automated weapon defences. Upon disabling these defences, the player can proceed.
 
