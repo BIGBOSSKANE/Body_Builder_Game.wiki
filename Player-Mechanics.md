@@ -51,6 +51,9 @@ These legs have no special ability.<br>
 **Groundbreakers**<br>
 If you have fallen further than your max jump height, these legs automatically combine to form a spinning drill bit that can destroy damaged floor blocks. This makes destroying such blocks a challenge of getting up to a vantage point and making sure there is a clear path from which to leap downwards. Once the drill is activated, you pass through and destroy damaged floor as though it wasn't there. Upon landing on any non-damaged floor, the legs spin back out from their combined drill form.<br>
 
+**Sea Carvers**<br>
+These legs combine in water to create a propeller, that effectively allows you to effectively fly underwater. While in water, you have a much faster movement speed than on the ground, and you can move directly upwards, breaching the surface of the water to perform a jump much larger than you would usually be able to.<br>
+
 **Powersliders**<br>
 While the player is moving sideways, they can press the "Right Mouse Button" to slide along the ground, allowing them to pass through narrow spaces. The duration of the slide will be for as long as the player holds down the button, or until the player falls off of a ledge, or comes in contact with an enemy or wall.<br>
 
