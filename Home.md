@@ -9,4 +9,8 @@ The problem is that your body was damaged during the spread of the corruption, a
 ### Our Design Pillars
 • Adapt, Improvise and Overcome<br />
 • Linear levels and learning<br />
-• Modular construction and deconstruction of the player character ingame
+• Modular construction and deconstruction of the player character in-game
+
+
+### Our Target Audience
+_______
