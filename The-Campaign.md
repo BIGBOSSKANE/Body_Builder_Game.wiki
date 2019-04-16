@@ -57,8 +57,13 @@ Colour Scheme: Purple (Dusk), Dark Grey, Yellow
 
 District 7 - The Pillar of Ascension (space elevator)
 Colour Scheme: Silver, Dark Grey, Blue
-* As the player enters the space elevator, they will 
-The space elevator, connecting the AI's orbital platform to the world.
+* The space elevator called the Pillar of Ascension connects the AI on its orbital platform to the world it controls below
+* As the player enters the space elevator, they will find that the AI has disabled power to it. The challenge will then be to platform around the elevator (which consistently remains in the centre of the level), reaching power cells to increase its speed and buttons to open doors that are blocking it
+* Each of these goals may be right next to the elevator, or exist much further out on large platforms extending from the space elevator
+* Each time they speed up the elevator (which is necessary, the elevator will require a certain number of power cells to reach the top), they will need to keep up with it, only being able to stop when it encounters a door.
+* They will also have to face many enemies surrounding the elevator
+* The boss of this location will be a hovering robot with missiles, lasers and cannon fire, that will attack the player in the upper reaches of the elevator. Here, the walls haven't been fully constructed, so the player will have to platform to and from areas of cover, whilst also using and keeping up with the elevator.
+* They will be given several opportunities to use the Deflector Arms to destroy damaged parts of the walls with the boss' own lasers, causing chunks to swing out, still held to the structure by girders, and strike the boss. If they damage the boss enough, it's seals will not hold up well enough to maintain pressure and keep out the cold of the outer atmosphere, causing it to freeze and explode, just as the left returns to a more solid section of the elevator shaft, sealing the player back in a pressurised area.
 
 
 District 8 - Zenith
