@@ -50,7 +50,7 @@ District 6 - Skylines
 Colour Scheme: Purple (Dusk), Dark Grey, Yellow
 (The main city, patrolled by the possessed hordes of the AI)
 * As the player enters the dominion of the Corruption, enemies roam the streets and lower floors of every building. They will have to quickly get to the rooftops (using Porter, their now friendly elevator who is in control of most residential elevators in the state).
-* There will be a lot of puzzles and platforming challenges using cranes, and sneaking by artillery bots that patrol the skylines for anti-air purposes
+* There will be a lot of puzzles and platforming challenges using cranes, and sneaking by spotlights and artillery bots that patrol the skylines for anti-air purposes
 * Towards the end of the level, they will be moving along the arm of a crane that leads towards the space elevator, but it is shot down by the boss
 * The boss is a walking fortress, containing a small level within itself. The player must avoid its cannon, laser and missile attacks to climb on board, and will have to then overload three power cores within it to destroy it. At intervals through the boss fight, it will jump up in the air, turning sideways at it climbs onto buildings, forcing the player to make sure that their positioning allows for the level to be rotated without them falling out and to their death.
 * Defeating the boss will cause it to go haywire for a moment, firing off external missiles in every direction, destroying the otherwise impassable door to the space elevator and allowing the player to pass through.
