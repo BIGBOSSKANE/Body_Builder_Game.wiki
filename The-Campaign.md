@@ -57,9 +57,11 @@ Colour Scheme: Purple (Dusk), Dark Grey, Yellow
 
 District 7 - The Pillar of Ascension (space elevator)
 Colour Scheme: Silver, Dark Grey, Blue
+* As the player enters the space elevator, they will 
 The space elevator, connecting the AI's orbital platform to the world.
 
 
 District 8 - Zenith
 Colour Scheme: Black, Silver, Red
 The orbital platform on which the AI resides.
+* The corruption is the final boss, and it will try to infect the player with a virus, from the legs up. The player will need to make use of the disconnect mechanic, swapping out parts to avoid the corruptions spread, and using each unique part throughout the fight to successfully complete a puzzle and activate a power cell. Once all power cells are operational, they will power a safeguard that traps the AI, disconnecting it from the world below that it had corrupted.
