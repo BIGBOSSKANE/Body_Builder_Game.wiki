@@ -9,13 +9,13 @@ District 1 - The City Outskirts:
 * The boss of this location could be Porter, a highly advanced elevator system, that the player could use throughout the rest of the levels.
 
 
-District 2 - The Sawmills:
-(Expansion and Energy Production)
+District 2 - The Lumberfall District:
+(Expansion and Fuel Production)
 * Here the player will be introduced to more dangerous environmental hazards to avoid whilst solving puzzles
 * Players can be introduced to the fact that enemies can be killed using environmental hazards
-* The boss of this location could be Cleaver, a hovering drone with a huge inbuilt circular saw.
+* The boss of this location could be Cleaver, a hovering drone with a huge inbuilt circular saw. The player will have to dodge it as it bounces around the level, setting up traps to lock it in place and shoot at it. Once it is defeated, the huge land-clearing robots between the Lumberfall and Forgelands districts will be powered down, allowing the player to pass through.
 
-District 3 - The Furnaces/Forge:
+District 3 - The Forgelands:
 (Energy Production, Robot Production)
 
 
