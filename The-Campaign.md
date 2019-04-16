@@ -39,13 +39,21 @@ Colour Scheme: Black, Blue, Green
 District 5 - The Hydroplant
 Colour Scheme: Blue, Grey
 (Energy production and damaging wave management on the shores of the main city)
-* 
+* Continuing on from the latest level, the player will start in the depths of the Hydropower plant, trying to reach the top. In the depths, the facility is slightly flooded.
+* Here players will have to solve various puzzles to open flood gates or damage walls and increase the water level. Once they've done so, they can use the Sea Carver legs to continue up to the higher reaches of the facility and complete underwater enemy and hazard avoiding puzzles.
+* The end boss is a robotic Kraken, that will look in through portholes and see them as they reach the top of the facility.
+* It will attack with single arms, smashing sideways through walls (the walls telegraph a coming attack by buckling inwards 3 times, with the attack coming through on the third hit).
+* The player must try to use doors to cut off the tentacles once they have smashed into the facility.
+* The robotic Kraken ends up destroying the facility, and the player is carried by water currents, emerging on the surface, where they find themselves on a platform out at sea with an extended pier connecting them to the city.
 
 District 6 - Skylines
 Colour Scheme: Purple (Dusk), Dark Grey, Yellow
 (The main city, patrolled by the possessed hordes of the AI)
-The player will need to stick to the rooftops to have any chance of passing through safely, to the space elevator in the city's centre.
-
+* As the player enters the dominion of the Corruption, enemies roam the streets and lower floors of every building. They will have to quickly get to the rooftops (using Porter, their now friendly elevator who is in control of most residential elevators in the state).
+* There will be a lot of puzzles and platforming challenges using cranes, and sneaking by artillery bots that patrol the skylines for anti-air purposes
+* Towards the end of the level, they will be moving along the arm of a crane that leads towards the space elevator, but it is shot down by the boss
+* The boss is a walking fortress, containing a small level within itself. The player must avoid its cannon, laser and missile attacks to climb on board, and will have to then overload three power cores within it to destroy it. At intervals through the boss fight, it will jump up in the air, turning sideways at it climbs onto buildings, forcing the player to make sure that their positioning allows for the level to be rotated without them falling out and to their death.
+* Defeating the boss will cause it to go haywire for a moment, firing off external missiles in every direction, destroying the otherwise impassable door to the space elevator and allowing the player to pass through.
 
 District 7 - The Pillar of Ascension (space elevator)
 Colour Scheme: Silver, Dark Grey, Blue
