@@ -6,6 +6,8 @@
 * Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 * You gain additional height while you have legs and/or arms equipped, limiting your ability to enter low areas. To keep this consistent, the dimensions of each part (head, arms and legs) should remain the same regardless of special abilities.<br>
 
+___
+
 ### Head
 As just a head, your character rolls around, gathering speed up to a certain limit. You are the smallest form you can be, allowing you to traverse tight spaces. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority (that is, it will always snap above the position of any arms or legs it comes in contact with, rather than the legs or arms snapping to the head). You cannot replace your head in the game, but potentially later in development, we can add modifications.
 
@@ -14,6 +16,8 @@ Your head is capable of adhering to and rolling along any surface whilst not att
 
 **Spear Augment**<br>
 Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This outer hitbox managed collisions but doesn't damage you, the only way to take damage is to have the central hitbox (the size of your head) take damage. This holds your central (primary) hitbox above the ground and allows you to traverse spikey floor.<br>
+
+___
 
 ### Arms
 With just arms and a head, your character can now jump 2/5 the height of what you could with legs, but you are shorter than if you also had legs. Most arms allow you to pick up and carry a box by standing next to it and pressing the "Left Mouse Button", pressing it once more to drop it. Most arms also allow you to climb on surfaces with handholds, including both walls and ceilings. When equipped with arms that have an active ability, and whilst away from a box, you can aim using the cursor relative to the character controller, and use that ability by pressing the "Left Mouse Button". When connecting with other pieces, the arms have the second highest position-snap priority (that is, it will always snap above the position of any legs it comes in contact with).
@@ -32,6 +36,8 @@ Fire a grappling hook towards the cursor position by pressing the "Left Mouse Bu
 
 **Shield**<br>
 Allows you to create a circular forcefield upon pressing and holding the "Left Mouse Button", around you for a short time. While the shield is active, it absorbs enemy laser fire and then directs it towards the cursor (both absorbing and emitting from the edge of the forcefield).<br>
+
+___
 
 ### Legs
 With legs, you gain access to the character's full jumping potential but also become taller, limiting the spaces that you can fit into. When connecting with other pieces, the legs have the highest position-snap priority (that is, every other part will snap above the position of the legs). Most legs have passive abilities, but those with active powers can be controlled using the "Right Mouse Button".<br>
