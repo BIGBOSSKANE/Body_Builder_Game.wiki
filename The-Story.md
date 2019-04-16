@@ -4,11 +4,16 @@ Level Sequence:
 
 District 1 - The City Outskirts:
 (This area is beyond the governance of the AI, but is still under the effects of its corruption, and is in a state of neglect).
+* Here we will be able to introduce the basic mechanics to enemies without the threat of enemy attacks
+* We can introduce enemies slowly as rogue bots that have strayed from their usual patrol routes
+* The boss of this location could be Porter, a highly advanced elevator system, that the player could use throughout the rest of the levels.
 
 
 District 2 - The Sawmills:
 (Expansion and Energy Production)
-
+* Here the player will be introduced to more dangerous environmental hazards to avoid whilst solving puzzles
+* Players can be introduced to the fact that enemies can be killed using environmental hazards
+* The boss of this location
 
 District 3 - The Furnaces/Forge:
 (Energy Production, Robot Production)
