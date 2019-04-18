@@ -2,3 +2,5 @@ The overworld design is split into several screens divided by the district. Runn
 The background behind this will show a view of silhouettes of both the district and the ground, with a vibrant skyline that uses a saturated colour palette from that district. Alternatively, the level that the player selects could be represented by the robot's head, to tie it in closer to the game (this will be easy to swap out, so we can see what works better visually once we have built the screen).
 
 Buttons used to navigate back to the main screen, and the settings screen will be found at the bottom, either in white, grey, or the same colour as the sky.
+
+Pressing the side arrow key at the edge of the line of rings, will swipe the screen to the next district, with its own colour scheme and unique silhouetted city design.
