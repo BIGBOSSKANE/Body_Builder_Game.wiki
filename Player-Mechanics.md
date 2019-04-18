@@ -28,6 +28,9 @@ Clicking and holding the left click button causes the arms to fold up over your 
 **Basic**<br>
 These arms have no special ability, they can only be used to pick things up and hold on to surfaces with handholds.<br>
 
+**Lifter**<br>
+Able to hold up doors or pick up heavy cubes (indicated by orange colour and heavy symbol), or open vertical doors with the same symbol on them and hold them open. While under the door, you can detach just your head, and leave the body holding the door open. Alternatively, they can just pick up heavy cubes and punch through damaged walls.<br>
+
 **Cannon**<br>
 Allows you to charge and fire projectiles by pointing with the cursor, and holding and releasing the "Left Mouse Button", with a short distance aiming indicator. Projectiles are unaffected by gravity and can be used to temporarily activate buttons, or kill enemies.<br>
 
