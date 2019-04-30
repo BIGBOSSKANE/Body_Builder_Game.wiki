@@ -1,4 +1,0 @@
-# Camera Movement
-**Camera Movement**<br>
-The camera will be centred on the player character, with the height and outward zoom increased as the player accrues more parts. When the player reaches the edge of the level, the camera should lock in place, so that the area the player can interact with stays onscreen rather than the bare walls surrounding the game.<br>
-Whenever the player enters a new puzzle that spans a large area, it may be worth locking the player controller in place, and then zooming the character controller out and panning it through the level to provide a tour of its important elements.
