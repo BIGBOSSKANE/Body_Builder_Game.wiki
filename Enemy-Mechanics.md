@@ -2,7 +2,7 @@
 ### Basic Enemies
 These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
 
-**Banshee**<br>
+**Banshee (Stationary Laser Turret)**<br>
 These mounted (immobile) robot turrets constantly aim towards the player with a red laser. When the player is within their line of sight, they will charge up a shot over 1.5 seconds and fire a powerful beam for 3 seconds. Whilst firing the beam, it will stop following the player and continually aim at the same location. This laser instantaneously kills the player, but can also be used to power up energy cells, destroy other enemies, or destroy debris and damaged floors.<rb>
 
 **Defence Drone**<br>
@@ -11,7 +11,7 @@ These hovering drones patrol back and forwards along a scripted path. They have 
 **Porterbot**<br>
 These small helicopter drones move around the level carrying boxes, along scripted, looping paths. Jumping on them from above will kill the player as they hit the helicopter blades. Shooting it will destroy it and cause it to drop its cargo. Larger porterbots will carry platforms suspended by ropes, allowing the player to jump on board and take a ride.<rb>
 
-**Gyre**<br>
+**Gyre (Cleaning Beyblade)**<br>
 These spinning top robots are low to the ground, have sawblade edges which will damage the player, and a flat top which, when jumped on, gives the player a large upwards boost. These robots move on a looping path along a flat surface, stopping at ledges or walls to move in the opposite direction. If two collide with each other, one will jump on the head of the other, stacking to become a column that can keep building upwards (with the larger stack jumping on top of the smaller stack each time). Large columns like this allow the player to create much higher jumping platforms and allow them to reach new heights.<br>
 These robots are stationed throughout the districts as cleaners, and are deployed from cleaning modules throughout the level. If debris falls near a cleaning module, it will begin to deploy Gyres continuously. If debris falls near a Gyre, it will change its course to move towards the debris. The player can kill a Gyre by shooting its top with the Cannon arms or jumping on them with Groundbreaker legs.<br>
 Visual Design: Rounded edge rectangle for the top part, with an extruded (vertically symmetrical) trapezium on top which acts as the jump boost. We can also have a police siren on top that activates if it sees the player or debris on the ground.  The bottom should be a circle on another layer, and the top should tilt over it as it is moving, as it leans into the motion. Spinning blades will be in the centre of the upper body, extruding outwards.
@@ -23,7 +23,7 @@ ___
 These enemies are not as common, and often have an area of the level custom-built for them. The player must defeat a miniboss before they can proceed.<br>
 
 **Artillery**<br>
-This robot is like a Banshee with spider legs, that can move along the ground to follow the player whilst aiming a laser at them. It will also fire three missiles into the air every ten seconds, which will then strike three sepearately telegraphed areas directly downwards from the top of the screen. Each shot will kill the player instantly. The only way to kill an artillery is to platform above it to dodge the laser, while avoiding the missiles, and then use Cannon arms or Groundbreaker legs to hit it whilst the laser is on cooldown.<rb>
+This robot is like a Banshee with spider legs, that can move along the ground to follow the player whilst aiming a laser at them. It will also fire three missiles into the air every ten seconds, which will then strike three separately telegraphed areas directly downwards from the top of the screen. Each shot will kill the player instantly. The only way to kill an artillery is to platform above it to dodge the laser while avoiding the missiles, and then use Cannon arms or Groundbreaker legs to hit it whilst the laser is on cooldown.<rb>
 
 ___
 
