@@ -6,7 +6,7 @@
 * Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 * You gain additional height while you have legs and/or arms equipped, limiting your ability to enter low areas. To keep this consistent, the dimensions of each part (head, arms and legs) should remain the same regardless of special abilities.<br>
 
-**Camera Movement**<br>
+###Camera Movement
 The camera will be centred on the player character, with the height and outward zoom increased as the player accrues more parts. When the player reaches the edge of the level, the camera should lock in place, so that the area the player can interact with stays onscreen rather than the bare walls surrounding the game.<br>
 Whenever the player enters a new puzzle that spans a large area, it may be worth locking the player controller in place, and then zooming the character controller out and panning it through the level to provide a tour of its important elements.
 
