@@ -3,7 +3,11 @@
 These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
 
 **Banshee (Stationary Laser Turret)**<br>
-These mounted (immobile) robot turrets constantly aim towards the player with a red laser. When the player is within their line of sight, they will charge up a shot over 1.5 seconds and fire a powerful beam for 3 seconds. Whilst firing the beam, it will stop following the player and continually aim at the same location. This laser instantaneously kills the player, but can also be used to power up energy cells, destroy other enemies, or destroy debris and damaged floors.<rb>
+These mounted (immobile) robot turrets always aim towards the player with a red laser. When the player is within their line of sight, they will charge up a shot over 1.5 seconds and fire a powerful beam for 3 seconds. Whilst firing the beam, it will stop following the player and continually aim at the same location.  This laser instantaneously kills the player, but can also be used to power up energy cells, destroy other enemies, or destroy debris and damaged floors. The purpose of the 3-second duration is for two reasons. The first is that it will prevent the player from simply jumping over it. The second is that the player will gain access to a power that allows them to redirect the laser towards enemies, destructible environment, and power cells.
+
+We could potentially (stretch goal) add mirror level mechanic later, where the laser can reflect off of elements of the environment, so the player needs to note which directions the laser will come at them from, or potentially move elements of the environment to set up a path for the laser to reach a power cell.
+
+<rb>
 
 **Defence Drone**<br>
 These hovering drones patrol back and forwards along a scripted path. They have a yellow scanning cone in front of them, and if the player enters it, the drone will give chase and begin firing rapidly at the player.<rb>
