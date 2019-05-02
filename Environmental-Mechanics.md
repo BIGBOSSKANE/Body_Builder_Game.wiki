@@ -3,7 +3,14 @@
 As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
 
 **Button**<br>
-These activate or deactivate adjacent mechanisms and hazards (Cables, Conveyor Belts, Electrified Ground, Fans, Gates, Moving Platforms and Sawblades). They most often appear flat to the ground and can be held down by the weight of the player character, their detached parts, a cube, or temporarily activated by fire from the Cannon Arms.<br>
+Each button is as wise as the character is tall, and comprised of a grey outer ring (up the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
+When the player's legs or torso, or a cube is placed on a button, it will activate. Some buttons are different, using yellow and black diagonal stripes instead of the metal ring (in the same way that heavy boxes are indicated), these can only be triggered by heavy boxes. 
+
+Each button has a specific colour and is linked to a door, fan, conveyor belt, or another mechanical level element by a cable (which has a matching coloured light indicator above or adjacent to it), and when activated, will trigger that element, and cause both the button and cable to glow. Typically, green lights are linked to doors, blue lights are linked to fans, whilst orange and red lights may be linked to hazards like sawblades and electrified ground.
+
+Some buttons will have permanent effects. For instance, standing on a button could open a door. If the player leaves the button, the door remains open. If the player moves back over the button, the door will close and stay closed.
+Some buttons have impermanent effects that use timers. Beneath the button, there will be several light indicators in a row. When the button is pressed, the lights will slowly fill up, and an accelerating ticking sound will play, up until the variable time limit ends. Once it has done so, the player will need to remove whatever they placed on the button and put it on again to activate whatever the button is linked to.
+<br>
 
 **Cable**<br>
 Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
