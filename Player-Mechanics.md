@@ -10,6 +10,10 @@
 The camera will be centred on the player character, with the height and outward zoom increased as the player accrues more parts. When the player reaches the edge of the level, the camera should lock in place, so that the area the player can interact with stays onscreen rather than the bare walls surrounding the game.<br>
 Whenever the player enters a new puzzle that spans a large area, it may be worth locking the player controller in place, and then zooming the character controller out and panning it through the level to provide a tour of its important elements.
 
+#### Screen Size
+The screen size should scale slightly based on the number of components the player has, making them feel as though their height has increased their vision, and their ability to access more of the map. When the player is just a head, the screen size should be the height of 7 full body characters, just a head and one other component, 8 full body characters, and complete, 9 full body characters. Scaling will occur over 1 second, and start 0.5 seconds after the player has gained or lost a component.
+
+When the character is on an elevator or reformation (checkpoint) platform, they can scroll down to move the camera outwards to expand the screen to up to double its size, allowing them to see the puzzle and its elements. Moving off of the platform, will cause the screen to zoom back in over a 2 second period after a 0.5 second delay. Preventing zooming out while in the middle of the level is intentional, as the aim is to make the player feel more immersed and reactionary, while scrolling initially allows them to orient themselves or strategize (which makes the game slightly less exciting but a bit easier). This allows the player to choose their own pace of approach.
 ___
 
 ### Head
