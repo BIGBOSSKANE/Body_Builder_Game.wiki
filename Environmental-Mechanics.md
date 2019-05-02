@@ -20,6 +20,9 @@ Some buttons have impermanent effects that use timers. Beneath the button, there
 **Cable**<br>
 Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
 
+**Cloner**<br>
+This is a small podium that acts as a checkpoint Whenever you step on it, it saves your part configuration, allowing them to respawn there instead of the start of the level if you die. The cloner does not save the level, so they should be used between puzzles that don't connect to each other.<br>
+
 **Conveyor Belt**<br>
 Moves debris, enemies, the player character and cubes in the direction that the conveyor belt spins.<br>
 
@@ -35,6 +38,9 @@ Doors will primarily be used to force the player to explore and experiment with 
 
 **Electrified Ground**<br>
 This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head.<br>
+
+**Elevator**<br>
+After the first district, Porter, your transport companion will be used to signify the end and beginning of most levels. Entering the elevator at the start of the level and pressing up will cause you to return to the overworld. Entering the elevator at the end of the level will automatically snap you to an animation of the elevator either ascending or descending and end the level, moving to the next one if there are more left in the district. Potentially the camera could zoom in on the player, and a loading screen could play out in the elevator, before the camera zooms out on the next level.<br>
 
 **Fans**<br>
 These spawn air current projectiles that move perpendicular to the motion of the fan's blades. The air currents will push debris, the player and cubes forcefully in the direction they are travelling, by an amount greater than gravity.<br>
