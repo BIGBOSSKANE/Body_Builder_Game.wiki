@@ -40,8 +40,10 @@ Able to hold up doors or pick up heavy cubes (indicated by orange colour and hea
 **Cannon**<br>
 Allows you to charge and fire projectiles by pointing with the cursor, and holding and releasing the "Left Mouse Button", with a short distance aiming indicator. Projectiles are unaffected by gravity and can be used to temporarily activate buttons, or kill enemies.<br>
 
-**Grappling**<br>
-Fire a grappling hook towards the cursor position by pressing the "Left Mouse Button". If you hit a designated anchor point, the grapple will remain attached, allowing you to swing across gaps. If you are on the ground and have fired the grapple successfully at an anchor point, you will not be pulled towards it, you must either jump off of the edge of your platform to swing. Alternatively, whilst on the ground, and connected to a grappling point, you can press the "Spacebar" button to disconnect your arms and legs (instead of just legs) and then roll along the rope as a head (which becomes a solid platform, connecting the arms and the anchor point.<br>
+**Tether**<br>
+Fire a grappling hook towards the cursor position by pressing the "Left Mouse Button". If you hit a designated anchor point, the grapple will remain attached, allowing you to swing across gaps. If you are on the ground and have fired the grapple successfully at an anchor point, you will not be pulled towards it, you must either jump off of the edge of your platform to swing. Alternatively, whilst on the ground, and connected to a grappling point, you can press the "Spacebar" button to disconnect your arms and legs (instead of just legs) and then roll along the rope as a head (which becomes a solid platform, connecting the arms and the anchor point.
+While tethered, you also act as a lightning conductor to the target, so you can detach and use your body as a sacrifice to charge a power cell.
+<br>
 
 **Shield**<br>
 Allows you to create a circular forcefield upon pressing and holding the "Left Mouse Button", around you for a short time. While the shield is active, it absorbs enemy laser fire and then directs it towards the cursor (both absorbing and emitting from the edge of the forcefield).<br>
