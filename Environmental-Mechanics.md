@@ -20,6 +20,10 @@ These blocks of the ground look cracked and broken. The player can use the Groun
 **Debris**<br>
 These scraps of metal attract Gyre robots, they are produced by destroyed enemy robots.<br>
 
+**Door**<br>
+Doors manipulated by buttons and power cells. They can slide up, down, left, right, or swing on a hinge. Enemies caught beneath a closing door are destroyed (or in the case of a boss, damaged).<br>
+Doors will primarily be used to force the player to explore and experiment with levels of the environment. However, there are alternative uses. In the case of two parallel passages (one on top of the other), a vertical sliding door can be used to always block one of the passages, or whilst raised, act as a jumping platform in the area above the lower passage. Hinge joints can be used in a similar way, as both doors, but also platforms to jump from.
+
 **Electrified Ground**<br>
 This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head.<br>
 
