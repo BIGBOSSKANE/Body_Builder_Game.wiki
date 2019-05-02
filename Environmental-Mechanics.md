@@ -2,6 +2,11 @@
 **Structures**<br>
 As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
 
+**Box**<br>
+Boxes are all squares that vary in size, from just smaller than the character's torso, to squares the height of the player. Small boxes can be picked up and placed by the character, provided they have arms. The player character can also push boxes (regardless of the number of components they have) with a force increasing by the player's number of components (and overall mass), and decreasing with larger boxes. Weighted boxes (with a black and yellow caution outline on them) are heavy, and so pushing them  is only half as effective as pushing a non-weighted box. You also cannot pick these boxes up except with the specialised Lifter arms. Large boxes cannot be lifted, and should use a shoving animation to indicate their mass.
+Boxes do not rotate, and can be used by the player as platforms from which to jump. Puzzle solutions may involve placing a box above a fan, and using it as a platform to reach heights above which the player could reach by just using the fan.
+Boxes can also begin, or be placed or pushed into corners. Without arms, they then become impossible to move. In this way we can set levels up so that the player can only use the box as a platform, and then later gain additional uses for it if they acquire arms. To prevent the player from getting stuck in a level by misplacing a box, walls that boxes aren't supposed to get stuck against should have short ledge in front of them (a quarter the height of a small block), so that the box stops against the ledge, and then the player can stand on the ledge and push it back away from the wall.<br>
+
 **Button**<br>
 Each button is as wise as the character is tall, and comprised of a grey outer ring (up the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
 When the player's legs or torso, or a cube is placed on a button, it will activate. Some buttons are different, using yellow and black diagonal stripes instead of the metal ring (in the same way that heavy boxes are indicated), these can only be triggered by heavy boxes. 
@@ -17,9 +22,6 @@ Connects a button to a mechanism or hazard that is further away. This connection
 
 **Conveyor Belt**<br>
 Moves debris, enemies, the player character and cubes in the direction that the conveyor belt spins.<br>
-
-**Cube**<br>
-These boxes can be picked up, carried, and dropped by a player character with arms. They can be used to hold down buttons, or as small platforms from which to jump.<br>
 
 **Damaged Floor**<br>
 These blocks of the ground look cracked and broken. The player can use the Ground Breaker legs or a Banshee beam to destroy it.<br>
