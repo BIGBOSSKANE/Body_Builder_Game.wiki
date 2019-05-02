@@ -11,6 +11,11 @@ Colour Scheme: Green, grey and blue
 * We can introduce enemies slowly as rogue bots that have strayed from their usual patrol routes
 * The boss of this location could be Porter, a highly advanced elevator system, that the player could use throughout the rest of the levels.
 
+<br>
+The first few levels will use lighting at the end of each level, guiding the player character to walk off the screen to the next level. There will only be a small number of these levels, up until the player fights Porter, the elevator AI.
+Once the player has beaten this boss, Porter allies itself with the player, and acts as the entrance and exit point of most levels. At this stage, rays of light won't be necessary to indicate the ends of a level, which is important as it won't fit some of the level environments.
+<br>
+
 
 District 2 - The Lumberfall District:
 Colour scheme: Brown, Grey and Green
