@@ -15,14 +15,14 @@ Each button has a specific colour and is linked to a door, fan, conveyor belt, o
 
 There are 3 different types of buttons, each with their own activation requirements.<br>
 
+_Pressure Buttons_<br>
+These buttons only activate while there is a weight on them. As soon as the weight is removed, they instantaneously deactivate. They have 4 springs along their front sides, and a horizontal glass tube, containing a large spring coil in the front-centre of their design.<br>
+
 _Switch Buttons_<br>
 These buttons have permanent effects. For instance, standing on the button could open a door. Once you have left the button, the door will remain open (even if there is nothing still on the button). If you move back over the button after leaving it, the door will close and stay closed. These buttons have a single light on their front-centre, which lights up in their colour while the button is activated.<br>
 
 _Timer Buttons_<br>
 These buttons can be activated by any weight or physical projectiles, but only remain active for a set limit of time. Removing the weight or physical projectile from the Timer Button has no effect once it has started counting down, though reapplying it will reset the countdown timer. If you leave the weight on the Timer Button, it will remain activated. Once the countdown timer has finished, the button will deactivate. The timer is indicated by 5 light indicators in a row along its front. When the button is first activated, they all flash white once and then stay white. Every 5th of the countdown (which can vary in length between button), one of the lights goes out (after flickering for a few moments prior). Throughout the countdown, an accelerating, loudening ticking sound will play.<br>
-
-_Pressure Buttons_<br>
-These buttons only activate while there is a weight on them. As soon as the weight is removed, they instantaneously deactivate. They have 4 springs along their front sides, and a horizontal glass tube, containing a large spring coil in the front-centre of their design.<br>
 
 **Cable**<br>
 Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
