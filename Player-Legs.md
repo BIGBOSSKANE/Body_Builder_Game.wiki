@@ -1,5 +1,6 @@
 ### Legs
 With legs, you gain access to the character's full jumping potential but also become taller, limiting the spaces that you can fit into. When connecting with other pieces, the legs have the highest position-snap priority (that is, every other part will snap above the position of the legs). Most legs have passive abilities, but those with active powers can be controlled using the "Right Mouse Button".<br>
+<br>
 
 **Afterburners**<br>
 While these legs are equipped, your jump capacity increases to 2, allowing you to jump once more while in the air.<br>
