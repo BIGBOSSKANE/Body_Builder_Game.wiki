@@ -27,8 +27,8 @@ These buttons can be activated by any weight or physical projectiles, but only r
 **Cable**<br>
 Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
 
-**Cloner**<br>
-This is a small podium that acts as a checkpoint Whenever you step on it, it saves your part configuration, allowing them to respawn there instead of the start of the level if you die. The cloner does not save the level, so they should be used between puzzles that don't connect to each other.<br>
+**Checkpoint/Cloner**<br>
+This is a small podium that acts as a checkpoint Whenever you step on it, it saves your part configuration, allowing them to respawn there instead of the start of the level if you die. The cloner does not save the state of level, only the player's parts, so they should be positioned between puzzles that don't directly connect to each other (in case the player respawns without a required component loadout that was available previously in the level).<br>
 
 **Conveyor Belt**<br>
 Moves debris, enemies, the player character and cubes in the direction that the conveyor belt spins.<br>
@@ -65,7 +65,10 @@ These allow the player character to climb walls .<br>
 These platforms move back and forth along a path laid out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level.<br>
 
 **Power Cells**<br>
-These batteries require powerful beams of energy to be charged. Once charged, they act as buttons that are always activated. The only way to source the energy to charge them is from the beam attack of a Banshee.<br>
+These batteries require powerful beams of energy to be charged. They will appear to be glass, metal-capped cylinders with a black lightning bolt etched on their front. Once charged, they glow yellow, blue or orange (based on the source that charged them... which does not have any impact of the mechanical effect), and activate all environmental features connected by cables permanently. The only way to source the energy to charge them is from the beam attack of a [Banshee](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics).<br>
+
+_Overcharged Power Cells_<br>
+Some Power Cells already contain corrputed energy, appearing to contain a green liquid, with green lightning surging along their surfaces. These Power Cells explode when charged like a normal Power Cell, destroying all destructible environment, enemies, and player parts in their radius (about 3 times the player's height). These will potentially see use in boss fights, as cores that need to be destroyed to damage the boss.<br>
 
 **Sawblades**<br>
 These blades move back and forwards along a path defined by a groove. If the player comes in contact with a saw blade, they will be killed.<br>
