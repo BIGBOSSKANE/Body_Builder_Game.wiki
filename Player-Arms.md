@@ -27,4 +27,4 @@ While tethered, you also act as a lightning conductor to the target, so you can 
 <br>
 
 **Shield**<br>
-Allows you to create a circular forcefield upon pressing and holding the "Left Mouse Button", around you for a short time. While the shield is active, it absorbs enemy laser fire and then directs it towards the cursor (both absorbing and emitting from the edge of the forcefield).
+Allows you to create a circular forcefield upon pressing and holding the "Left Mouse Button", around you for a short time. While the shield is active, it absorbs environmental and [enemy](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics) laser fire and then directs it towards the cursor (both absorbing and emitting from the edge of the forcefield).
