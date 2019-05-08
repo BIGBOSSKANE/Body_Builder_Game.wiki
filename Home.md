@@ -19,3 +19,16 @@ ___
 
 ### Our Target Audience
 Our target audience is 10 to 40-year-olds who have had at least some prior experience with platformers and puzzle games in the past. Basic jumping and movement will be expected, but each puzzle element and ability will have its own level structured around it, allowing for people who understand the basics to pick up the skills they need. It may feature some post-apocalyptic themes and dark humour that could potentially deter a younger audience.
+
+___
+
+### Pages
+[Enemy Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics)
+[Environmental Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Environmental-Mechanics)
+[Narrative](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Narrative)
+[Overworld](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Overworld)
+[Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics)
+[Player Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)
+[Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/ Player-Legs)
+[Rules](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Rules)
+[Campaign](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Campaign)
