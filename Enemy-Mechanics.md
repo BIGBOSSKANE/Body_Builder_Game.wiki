@@ -7,7 +7,7 @@ These enemies will show up regularly in levels, and will not only provide player
 **Gyre (Cleaning Beyblade)**<br>
 **Porterbot**<br>
 
-Find more details about Basic Enemies [Here](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Basic-Enemies)<br>
+Find more details about Basic Enemies [here](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Basic-Enemies).<br>
 ___
 
 ### Minibosses
