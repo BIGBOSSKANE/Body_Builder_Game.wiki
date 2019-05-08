@@ -53,27 +53,11 @@ While tethered, you also act as a lightning conductor to the target, so you can 
 **Shield**<br>
 Allows you to create a circular forcefield upon pressing and holding the "Left Mouse Button", around you for a short time. While the shield is active, it absorbs enemy laser fire and then directs it towards the cursor (both absorbing and emitting from the edge of the forcefield).<br>
 
+[Click Here to see specific Arm Components](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)
+
 ___
 
 ### Legs
-With legs, you gain access to the character's full jumping potential but also become taller, limiting the spaces that you can fit into. When connecting with other pieces, the legs have the highest position-snap priority (that is, every other part will snap above the position of the legs). Most legs have passive abilities, but those with active powers can be controlled using the "Right Mouse Button".<br>
+With Legs, you gain access to the character's full jumping potential but also become taller, limiting the spaces that you can fit into. When connecting with other pieces, the legs have the highest position-snap priority (that is, every other part will snap above the position of the legs). Most legs have passive abilities, but those with active powers can be controlled using the "Right Mouse Button".<br>
 
-**Afterburners**<br>
-While these legs are equipped, your jump capacity increases to 2, allowing you to jump once more while in the air.<br>
-
-**Basic**<br>
-These legs have no special ability.<br>
-
-**Groundbreakers**<br>
-If you have fallen further than your max jump height, these legs automatically combine to form a spinning drill bit that can destroy damaged floor blocks. This makes destroying such blocks a challenge of getting up to a vantage point and making sure there is a clear path from which to leap downwards. Once the drill is activated, you pass through and destroy damaged floor as though it wasn't there. Upon landing on any non-damaged floor, the legs spin back out from their combined drill form.<br>
-
-**Sea Legs**<br>
-These legs combine in water to create a propeller, that effectively allows you to effectively fly underwater. While in water, you have a much faster movement speed than on the ground, and you can move directly upwards, breaching the surface of the water to perform a jump much larger than you would usually be able to.<br>
-
-**Powersliders**<br>
-While the player is moving sideways, they can press the "Right Mouse Button" to slide along the ground, allowing them to pass through narrow spaces. The duration of the slide will be for as long as the player holds down the button, or until the player falls off of a ledge, or comes in contact with an enemy or wall.<br>
-
-**Vaulter's Greaves**<br>
-Frog-like legs that allow the player to jump much higher than they would usually be able to. Holding down and releasing the jump button will cause the player to crouch and then do an even larger jump on the release of the jump button.
-<br>
-Potentially, the player also bounces whenever they hit the ground, with some horizontal randomness applied to the jump, giving them a sense of powerful motion but unsteady control (like a pogo stick). If this is the case, the player would only be able to jump higher by timing their jump within a very short period of them hitting the ground.<br>
+[Click Here to see specific Leg Components](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Legs)
