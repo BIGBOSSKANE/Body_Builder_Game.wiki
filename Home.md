@@ -23,12 +23,12 @@ Our target audience is 10 to 40-year-olds who have had at least some prior exper
 ___
 
 ### Pages
-[Enemy Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics)
-[Environmental Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Environmental-Mechanics)
-[Narrative](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Narrative)
-[Overworld](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Overworld)
-[Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics)
-[Player Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)
-[Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/ Player-Legs)
-[Rules](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Rules)
+[Enemy Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics)<br>
+[Environmental Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Environmental-Mechanics)<br>
+[Narrative](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Narrative)<br>
+[Overworld](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Overworld)<br>
+[Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics)<br>
+[Player Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)<br>
+[Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/ Player-Legs)<br>
+[Rules](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Rules)<br>
 [Campaign](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Campaign)
