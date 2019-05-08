@@ -18,4 +18,4 @@ ___
 ___
 
 ### Our Target Audience
-........
+Our target audience is 10 to 40-year-olds who have had at least some prior experience with platformers and puzzle games in the past. Basic jumping and movement will be expected, but each puzzle element and ability will have its own level structured around it, allowing for people who understand the basics to pick up the skills they need. It may feature some post-apocalyptic themes and dark humour that could potentially deter a younger audience.
