@@ -29,6 +29,6 @@ ___
 [Overworld](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Overworld)<br>
 [Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics)<br>
 [Player Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)<br>
-[Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/ Player-Legs)<br>
+[Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Legs)<br>
 [Rules](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Rules)<br>
 [Campaign](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Campaign)
