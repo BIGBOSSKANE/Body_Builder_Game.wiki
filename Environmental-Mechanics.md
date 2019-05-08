@@ -8,14 +8,23 @@ Boxes do not rotate, and can be used by the player as platforms from which to ju
 Boxes can also begin, or be placed or pushed into corners. Without arms, they then become impossible to move. In this way we can set levels up so that the player can only use the box as a platform, and then later gain additional uses for it if they acquire arms. To prevent the player from getting stuck in a level by misplacing a box, walls that boxes aren't supposed to get stuck against should have short ledge in front of them (a quarter the height of a small block), so that the box stops against the ledge, and then the player can stand on the ledge and push it back away from the wall.<br>
 
 **Button**<br>
-Each button is as wise as the character is tall, and comprised of a grey outer ring (up the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
+Each button is as wise as the character is tall, and comprised of a grey outer ring (up to the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
 When the player's legs or torso, or a cube is placed on a button, it will activate. Some buttons are different, using yellow and black diagonal stripes instead of the metal ring (in the same way that heavy boxes are indicated), these can only be triggered by heavy boxes. 
 
 Each button has a specific colour and is linked to a door, fan, conveyor belt, or another mechanical level element by a cable (which has a matching coloured light indicator above or adjacent to it), and when activated, will trigger that element, and cause both the button and cable to glow. Typically, green lights are linked to doors, blue lights are linked to fans, whilst orange and red lights may be linked to hazards like sawblades and electrified ground.
 
-Some buttons will have permanent effects. For instance, standing on a button could open a door. If the player leaves the button, the door remains open. If the player moves back over the button, the door will close and stay closed.
-Some buttons have impermanent effects that use timers. Beneath the button, there will be several light indicators in a row. When the button is pressed, the lights will slowly fill up, and an accelerating ticking sound will play, up until the variable time limit ends. Once it has done so, the player will need to remove whatever they placed on the button and put it on again to activate whatever the button is linked to.
-<br>
+There are 3 different types of buttons, each with their own activation requirements.
+
+Some buttons have impermanent effects that use timers. Beneath the button, there will be several light indicators in a row. When the button is pressed, the lights will slowly fill up, and an accelerating ticking sound will play, up until the variable time limit ends. Once it has done so, the player will need to remove whatever they placed on the button and put it on again to activate whatever the button is linked to.<br>
+
+***Switch Buttons***<br>
+These buttons have permanent effects. For instance, standing on the button could open a door. Once you have left the button, the door will remain open (even if there is nothing still on the button). If you move back over the button after leaving it, the door will close and stay closed. These buttons have a single light on their front-centre, which lights up in their colour while the button is activated.<br>
+
+***Timer Buttons***<br>
+These buttons can be activated by any weight or physical projectiles, but only remain active for a set limit of time. Removing the weight or physical projectile from the Timer Button has no effect once it has started counting down, though reapplying it will reset the countdown timer. If you leave the weight on the Timer Button, it will remain activated. Once the countdown timer has finished, the button will deactivate. The timer is indicated by 5 light indicators in a row along its front. When the button is first activated, they all flash white once and then stay white. Every 5th of the countdown (which can vary in length between button), one of the lights goes out.<br>
+
+***Pressure Buttons***<br>
+These buttons only activate while there is a weight on them. As soon as the weight is removed, they instantaneously deactivate. They have 4 springs along their front sides, and a horizontal glass tube, containing a large spring coil in the front-centre of their design.<br>
 
 **Cable**<br>
 Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
