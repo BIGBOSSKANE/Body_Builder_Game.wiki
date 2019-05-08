@@ -18,7 +18,7 @@ When the character is on an elevator or reformation (checkpoint) platform, they 
 ___
 
 ### Head
-As just a head, your character rolls around, gathering speed up to a certain limit. You are the smallest form you can be, allowing you to traverse tight spaces. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority (that is, it will always snap above the position of any arms or legs it comes in contact with, rather than the legs or arms snapping to the head). You cannot replace your head in the game, but potentially later in development, we can add modifications.
+As just a head, your character rolls around, gathering speed up to a certain limit. You are the smallest form you can be, allowing you to traverse tight spaces. You can jump 1/5 the height of what you could with legs, but you can roll up ramps and launch yourself into the air that way. When connecting with other pieces, the head has the lowest position-snap priority (that is, it will always snap above the position of any arms or legs it comes in contact with, rather than the legs or arms snapping to the head). You cannot replace your head in the game, but potentially later in development, we can add the following modifications. If the level demands it, the player will receive a head augment automatically when crossing over a checkpoint, or entering the level for the first time. The augment will remain until the checkpoint or elevator after it is last needed.
 
 **Scaler Augment**<br>
 Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
