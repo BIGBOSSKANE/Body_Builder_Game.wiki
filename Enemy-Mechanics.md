@@ -2,14 +2,19 @@
 ### Basic Enemies
 These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
 
-**Banshee (Stationary Laser Turret)**<br>
-These mounted (immobile) robot turrets always aim towards the player with a red laser. When the player is within their line of sight, they will charge up a shot over 1.5 seconds and fire a powerful beam for 3 seconds. Whilst firing the beam, it will stop following the player and continually aim at the same location.  This laser kills the player, but can also be used to power up energy cells, destroy other enemies, or destroy debris and damaged floors. The laser does not destroy the player immediately though, instead, it causes them to freeze, with a lightning effect surging over them for 1.5 seconds, and then they explode and die. The reasoning for this effect is so that the player can use the Tether arms to create a pseudo power cord from the torso to a power cell (the player will be able to bait a banshee laser while connected to a power cell, then detach their head at the last second, sacrificing their body to charge the cell).
+**Banshee**<br>
+These mounted and immobile laser turrets always aim towards the player with a red laser (that fades over a few centimetres of screen space). When the player is within their line of sight (there is no terrain, enemies or objects between them), they will charge up a shot over 1.5 seconds and fire a powerful beam for 3 seconds.
 
-The purpose of the 3-second duration is for two reasons. The first is that it will prevent the player from simply jumping over it. The second is that the player will gain access to a power that allows them to redirect the laser towards enemies, destructible environment, and power cells.
+Whilst firing the laser beam, it will immediately stop following the player and remain locked at the same angle as when it started firing. This laser kills the player, but can also be used to power up energy cells, destroy other enemies, or destroy debris and damaged floors. The reason that the laser lasts this long, is so that the player cannot jump over it to dodge, it, and so that they can later use the [Shield Arms]() to redirect the laser towards the elements listed above.
 
-The banshee's wind up phase is made threatening by a metallic screech, and a rising rushing sound, as its front opens like teeth and the laser weapon extrudes outwards. When it fires the laser, the sound effect will be tied in with a heavily distorted scream.
+The laser does not destroy the player immediately though, instead, it causes them to freeze, with a lightning effect surging over them for 1.5 seconds, and then they explode and die. The reasoning for this effect is so that the player can use the Tether arms to create a pseudo power cord from the torso to a power cell (the player will be able to bait a banshee laser while connected to a power cell, then detach their head at the last second, sacrificing their body to charge the cell).
 
-We could potentially (stretch goal) add mirror level mechanic later, where the laser can reflect off of elements of the environment, so the player needs to note which directions the laser will come at them from, or potentially move elements of the environment to set up a path for the laser to reach a power cell.
+If the player leaves the line of sight during this charge up duration, the turret will wind down over 1 second. Whilst winding down, if the player re-enters the turret's line of sight, it will start at the previous level of charge it had. This help maintain a sense of threat, and also prevent issues like falling debris safe the player by fully resetting the banshee's charge.
+
+The banshee's charge up phase is made threatening by a metallic screech and rising rushing sound, as its front opens like teeth and the laser weapon extrudes outwards. When it fires the laser, the sound effect will be tied in with a heavily distorted scream.
+
+_**STRETCH GOAL**_
+We could potentially add mirror level mechanic later, where the laser can reflect off of elements of the environment, so the player needs to note which directions the laser will come at them from, or potentially move elements of the environment to set up a path for the laser to reach a power cell.
 
 <rb>
 
