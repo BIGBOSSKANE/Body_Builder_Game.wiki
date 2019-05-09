@@ -37,6 +37,6 @@ ___
 [Environmental Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Environmental-Mechanics)<br>
 
 **The Player**<br>
-[Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics)<br>
+[Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics-and-Animation)<br>
 [Player Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)<br>
 [Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Legs)<br>
