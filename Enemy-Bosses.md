@@ -8,7 +8,7 @@ After the player defeats Porter, he continues to act insane, but allies himself 
 **Blade**<br>
 In control of the sawmill district. This bossfight occurs in an encolsed room, with walls that have a variety of vertical, horizontal and diagonal walls at irregular intervals. It will float in the middle of the arena, and then fly towards the player. If the player dodges it, it will then continually bounce off of the walls it collides with for 15 seconds, getting faster over time, and then eventually embed itself in a wall, allowing the player to shoot at it and damage it. This will occur 3 times before the player can finally destroy it. If the blade collides with a player, it kills them instantly.<br>
 
-**Mark the Lava Shark**<br>
+**Mad Mark the Lava Shark**<br>
 Haunting the lava rivers of the Forgelands is a Lava Shark. It is resistant to the deadly liquid in which it swims. Its fin will often be visible above the surface. While submerged, it will throw up spouts of laval. It can also dive down, and then burst up in an arcing jump (telegraphed briefly by a bulge in the lava).<br>
 The player will not be able to fight Mark head on, and crazed scrawlings on the walls, and Porter's comments will also suggest this. Instead, they need to speed run through stretches of the facility that he lurks in. In the final section, they can activate an emergency flood gate and pour freezing water onto the lava river, freezing Mark the Lava Shark in stone.<br>
 
