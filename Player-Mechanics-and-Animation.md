@@ -14,14 +14,29 @@
 * _Full Body_ - Blinking, looking around with eyes and neck tilt (will look at cursor if there is mouse activity), slight bob up and down in shoulders as if breathing, some occasional shifting of weight between feet (potentially a separate animation).<br>
 
 **Move**
-* _Just a Head_ - 
-
+* _Just a Head_ - This will be done through programming, the head will rotate as a dynamic rolling object.
+* _Head and Arms_ - Spinning Roller, running arms, head bob with shoulder movement, slightly narrowed eyes.<br>
+* _Head and Legs_ - Running Legs, head bouncing (potentially), slightly narrowed eyes.<br>
+* _Full Body_ - Running Arms, running Legs, head bob with shoulder movement, slightly narrowed eyes<br>
 
 **Move into Idle**
+* _Just a Head_ - This will be done through programming, have the eyes, black face screen, and head case on different layers (as different objects). Have the eyes continue to spin in a circular motion for a bit after the head stops moving.<br>
+* _Head and Arms_ - <br>
+* _Head and Legs_ - <br>
+* _Full Body_ - <br>
+
+**Jump**
 * _Just a Head_ - <br>
 * _Head and Arms_ - <br>
+* _Head and Legs_ - <br>
+* _Full Body_ - <br>
 
-
+**Moving Jump**
+* _Just a Head_ - <br>
+* _Head and Arms_ - <br>
+* _Head and Legs_ - <br>
+* _Full Body_ - <br>
+<br>
 ### Camera Movement
 The camera will be centred on the player character, with the height and outward zoom increased as the player accrues more parts. When the player reaches the edge of the level, the camera should lock in place, so that the area the player can interact with stays onscreen rather than the bare walls surrounding the game.<br>
 Whenever the player enters a new puzzle that spans a large area, it may be worth locking the player controller in place, and then zooming the character controller out and panning it through the level to provide a tour of its important elements.
