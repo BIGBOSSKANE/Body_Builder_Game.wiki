@@ -8,10 +8,10 @@
 
 #### Basic Animations Required
 **Idle**
-* _Just a Head_ - Blinking, Looking around with eyes (will look at cursor if there is mouse activity), Antenna Twitch<br>.
-* _Head and Arms_ - Blinking, looking around with eyes and neck (will look at cursor if there is mouse activity), Slight bob up and down as if breathing.<br>
-*_Head and Legs_ - Blinking, Looking around with eyes and head tilt (will look at cursor if there is mouse activity).<br>
-*_Full Body_ - 
+* _Just a Head_ - Blinking, looking around with eyes (will look at cursor if there is mouse activity), Antenna Twitch.<br>
+* _Head and Arms_ - Blinking, looking around with eyes and neck tilt (will look at cursor if there is mouse activity), Slight bob up and down as if breathing.<br>
+*_Head and Legs_ - Blinking, looking around with eyes and head rotate (will look at cursor if there is mouse activity), some occasional shifting of weight between feet (potentially a separate animation).<br>
+*_Full Body_ - Blinking, looking around with eyes and neck tilt (will look at cursor if there is mouse activity), slight bob up and down in shoulders as if breathing, some occasional shifting of weight between feet (potentially a separate animation).<br>
 
 **Move**
 * _Just a Head_ - 
