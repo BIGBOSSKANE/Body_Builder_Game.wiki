@@ -6,6 +6,22 @@
 * Some limbs have active abilities. Arm abilities are aimed using the cursor's position in respect to the player character, and can be activated using the "Left Mouse Button". Leg abilities are mostly passive, but some are activated using the "Right Mouse Button".<br>
 * You gain additional height while you have legs and/or arms equipped, limiting your ability to enter low areas. To keep this consistent, the dimensions of each part (head, arms and legs) should remain the same regardless of special abilities.<br>
 
+#### Basic Animations Required
+**Idle**
+* _Just a Head_ - Blinking, Looking around with eyes (will look at cursor if there is mouse activity), Antenna Twitch<br>.
+* _Head and Arms_ - Blinking, looking around with eyes and neck (will look at cursor if there is mouse activity), Slight bob up and down as if breathing.<br>
+*_Head and Legs_ - Blinking, Looking around with eyes and head tilt (will look at cursor if there is mouse activity).<br>
+*_Full Body_ - 
+
+**Move**
+* _Just a Head_ - 
+
+
+**Move into Idle**
+* _Just a Head_ - <br>
+* _Head and Arms_ - <br>
+
+
 ### Camera Movement
 The camera will be centred on the player character, with the height and outward zoom increased as the player accrues more parts. When the player reaches the edge of the level, the camera should lock in place, so that the area the player can interact with stays onscreen rather than the bare walls surrounding the game.<br>
 Whenever the player enters a new puzzle that spans a large area, it may be worth locking the player controller in place, and then zooming the character controller out and panning it through the level to provide a tour of its important elements.
