@@ -1,4 +1,4 @@
-# Player Mechanics
+# Player Mechanics and Animation
 ### Basic Controls and Movement
 * You control character movement using "A" to move left, "D" to move right and "W" to jump.<br>
 * Press "Spacebar" to detach a part and jump.<br>
