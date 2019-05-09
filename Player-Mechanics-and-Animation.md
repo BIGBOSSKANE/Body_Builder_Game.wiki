@@ -14,29 +14,30 @@
 * _Full Body_ - Blinking, looking around with eyes and neck tilt (will look at cursor if there is mouse activity), slight bob up and down in shoulders as if breathing, some occasional shifting of weight between feet (potentially a separate animation).<br>
 
 **Move**
-* _Just a Head_ - This will be done through programming, the head will rotate as a dynamic rolling object.
-* _Head and Arms_ - Spinning Roller, running arms, head bob with shoulder movement, slightly narrowed eyes.<br>
+* _Just a Head_ - This will be done through programming, the head will rotate as a dynamic rolling object.<br>
+* _Head and Arms_ - Spinning Roller, running arms, forwards lean (slight), head bob with shoulder movement, slightly narrowed eyes.<br>
 * _Head and Legs_ - Running Legs, head bouncing (potentially), slightly narrowed eyes.<br>
-* _Full Body_ - Running Arms, running Legs, head bob with shoulder movement, slightly narrowed eyes<br>
+* _Full Body_ - Running Arms, running Legs, forwards lean (slight), head bob with shoulder movement, slightly narrowed eyes.<br>
 
 **Move into Idle**
 * _Just a Head_ - This will be done through programming, have the eyes, black face screen, and head case on different layers (as different objects). Have the eyes continue to spin in a circular motion for a bit after the head stops moving.<br>
-* _Head and Arms_ - <br>
-* _Head and Legs_ - <br>
-* _Full Body_ - <br>
+* _Head and Arms_ - Twist to slow down, roller spins backwards, tilts and rights self.<br>
+* _Head and Legs_ - Skid to a stop, head wobble.<br>
+* _Full Body_ - Skid to a stop, arm twist, head tilts and rights itself.<br>
 
-**Jump**
-* _Just a Head_ - <br>
-* _Head and Arms_ - <br>
-* _Head and Legs_ - <br>
-* _Full Body_ - <br>
+**Jump from Standstill**
+* _Just a Head_ - This will be done through programming. The player head will quickly expand and retract as though the plates are pulsing outwards to force it to briefly jump.<br>
+* _Head and Arms_ - The arms will wind backwards, and swing/pump forwards, inwards and upwards (like swinging your arms for a jump wind-up). Characters chest and balljoint will compress, then expand.<br>
+* _Head and Legs_ - Legs crouch and spring. Potentially later have another animation for the head lagging behind as the character body starts to fall.<br>
+* _Full Body_ - Arm wind up, leg crouch and spring.<br>
 
 **Moving Jump**
-* _Just a Head_ - <br>
-* _Head and Arms_ - <br>
-* _Head and Legs_ - <br>
-* _Full Body_ - <br>
+* _Just a Head_ - Same as idle.<br>
+* _Head and Arms_ - Same as idle, but with forwards lean, then angle backwards to even out.<br>
+* _Head and Legs_ - Legs skid/brace and jump.<br>
+* _Full Body_ - Upper body has a forwards lean, angling backwards to even out, while the legs skid/brace and jump.<br>
 <br>
+
 ### Camera Movement
 The camera will be centred on the player character, with the height and outward zoom increased as the player accrues more parts. When the player reaches the edge of the level, the camera should lock in place, so that the area the player can interact with stays onscreen rather than the bare walls surrounding the game.<br>
 Whenever the player enters a new puzzle that spans a large area, it may be worth locking the player controller in place, and then zooming the character controller out and panning it through the level to provide a tour of its important elements.
