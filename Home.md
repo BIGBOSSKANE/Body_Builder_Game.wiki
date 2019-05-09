@@ -40,3 +40,7 @@ ___
 [Player Mechanics](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Mechanics-and-Animation)<br>
 [Player Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms)<br>
 [Player Legs](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Legs)<br>
+
+___
+
+To add images, simply click "Edit" at the top left of the page, and then drag the image into the desired location.
