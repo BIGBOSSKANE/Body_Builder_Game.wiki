@@ -14,6 +14,8 @@ Colour Scheme: Green, grey and blue
 The first few levels will use lighting at the end of each level, guiding the player character to walk off the screen to the next level. There will only be a small number of these levels, up until the player fights Porter, the elevator AI.
 Once the player has beaten this boss, Porter allies itself with the player, and acts as the entrance and exit point of most levels. At this stage, rays of light won't be necessary to indicate the ends of a level, which is important as it won't fit some of the level environments.
 <br>
+The levels will start with a player moving upwards through sewers and stormwater pipes. They will eventually reach the basement of a large multi-storied warehouse. They will have to move through the warehouse to the exit on the other side, making it through each room. There are several lifts used to ascend to the (blocked) higher floors and carry around crates in the area. Obstacles will mostly be dense shelves of crates, as well as brick and corrugated metal walls. The level should be somewhat overgrown.
+<br>
 
 
 District 2 - The Lumberfall District:
