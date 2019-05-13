@@ -29,6 +29,8 @@ _Timer Buttons_<br>
 These buttons can be activated by any weight or physical projectiles, but only remain active for a set limit of time. Removing the weight or physical projectile from the Timer Button has no effect once it has started counting down, though reapplying it will reset the countdown timer. If you leave the weight on the Timer Button, it will remain activated. Once the countdown timer has finished, the button will deactivate. The timer is indicated by 5 light indicators in a row along its front. When the button is first activated, they all flash white once and then stay white. Every 5th of the countdown (which can vary in length between button), one of the lights goes out (after flickering for a few moments prior). Throughout the countdown, an accelerating, loudening ticking sound will play.<br>
 
 **Cable**<br>
+![](https://cdn.discordapp.com/attachments/563348503284416533/577384642362081301/Cable.jpg)
+<br>
 Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
 
 **Checkpoint/Cloner**<br>
