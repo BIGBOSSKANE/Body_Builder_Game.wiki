@@ -2,6 +2,7 @@
 These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
 
 **Banshee**<br>
+![](https://media.discordapp.net/attachments/563348503284416533/574046199795941378/Banshee.jpg?width=1289&height=725)
 These mounted and immobile laser turrets always aim towards the player with a red laser (that fades over a few centimetres of screen space). When the player is within their line of sight (there is no terrain, enemies or objects between them), they will charge up a shot over 1.5 seconds and fire a powerful beam for 3 seconds.
 
 Whilst firing the laser beam, it will immediately stop following the player and remain locked at the same angle as when it started firing. This laser kills the player, but can also be used to power up energy cells, destroy other enemies, or destroy debris and damaged floors. The reason that the laser lasts this long, is so that the player cannot jump over it to dodge, it, and so that they can later use the [Shield Arms](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Player-Arms) to redirect the laser towards the elements listed above.
@@ -19,15 +20,19 @@ We could potentially add mirror level mechanic later, where the laser can reflec
 **Bladebot**<br>
 Bladebots are hovering drones in centre of circular sawblades. They will have a laser from their centre pointed in either one direction, or in two opposite directions. If anything passes through the laser, it will accelerate forwards to a designated point. It may then either stay in that spot, or slowly reverse back to its original position.
 
+
 **Defence Drone**<br>
-These hovering drones patrol back and forwards along a scripted path. They have a yellow scanning cone in front of them, and if the player enters it, the drone will give chase and try to divebomb the player, ensuring mutual destruction.
+![](https://media.discordapp.net/attachments/563348503284416533/574046204963323904/Defence_Drone.jpg?width=1289&height=725)
+These hovering drones patrol back and forwards along a scripted path. They have a yellow scanning cone in front of them, and if the player enters it, the drone will give chase and try to divebomb the player, ensuring mutual destruction
 
 
 **Gyre (Cleaning Beyblade)**<br>
+![](https://media.discordapp.net/attachments/563348503284416533/570395141387583501/Gyre.jpg?width=1289&height=725)
 These spinning top robots are low to the ground, have sawblade edges which will damage the player, and a flat top which, when jumped on, gives the player a large upwards boost. These robots move on a looping path along a flat surface, stopping at ledges or walls to move in the opposite direction. If two collide with each other, one will jump on the head of the other, stacking to become a column that can keep building upwards (with the larger stack jumping on top of the smaller stack each time). Large columns like this allow the player to create much higher jumping platforms and allow them to reach new heights.<br>
 These robots are stationed throughout the districts as cleaners, and are deployed from cleaning modules throughout the level. If debris falls near a cleaning module, it will begin to deploy Gyres continuously. If debris falls near a Gyre, it will change its course to move towards the debris. The player can kill a Gyre by shooting its top with the Cannon arms or jumping on them with Groundbreaker legs.<br>
 Visual Design: Rounded edge rectangle for the top part, with an extruded (vertically symmetrical) trapezium on top which acts as the jump boost. We can also have a police siren on top that activates if it sees the player or debris on the ground.  The bottom should be a circle on another layer, and the top should tilt over it as it is moving, as it leans into the motion. Spinning blades will be in the centre of the upper body, extruding outwards.
 
 
 **Porterbot**<br>
+![](https://media.discordapp.net/attachments/563348503284416533/570395240377352205/Porter_Bot.jpg?width=1289&height=725)
 These small helicopter drones move around the level carrying boxes, along scripted, looping paths. Jumping on them from above will kill the player as they hit the helicopter blades. Shooting it will destroy it and cause it to drop its cargo. Larger porterbots will carry platforms suspended by ropes, allowing the player to jump on board and take a ride.<rb>
