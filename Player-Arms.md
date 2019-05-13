@@ -3,7 +3,7 @@
 With just arms and a head, your character can now jump 2/5 the height of what you could with legs, but you are shorter and slightly slower than if you also had legs. Without legs, the base of your torso elevates slightly into your chest, and a ball bearing wheel pops out of the base of the abdomen (there is no overall height change to the character. Rather than the initial idea of using the arms as pseudo-legs, the ball bearing cuts animation required and allows them to retain all functionality without legs. Arm movement will be the same as when running, but slightly slower).
 
 Most arms allow you to pick up and carry a box by standing next to it and pressing the "Left Mouse Button" whilst your mouse is hovering above it, clicking once more to drop it. You can also do this by pressing the "F" key whilst standing adjacent to a box you are facing, then "F" again to drop the box.
-Most arms will also allow you to climb on surfaces with handholds, including both walls and ceilings. To do so, you must press the direction of that surface as you collide with it (through running or jumping). Pressing the opposite direction or the jump button will cause your character to fall. If the player has legs whilst holding onto wall handholds, they can wall jump away from the wall. If the player has legs whilst holding onto roof handholds, they can press "Spacebar" to drop their legs, which can be useful for antagonising enemies or activating buttons below. The player cannot perform either of these tasks simultaneously, or whislt using an arm component's special ability.
+Most arms will also allow you to climb on surfaces with handholds, including both walls and ceilings. To do so, you must press the direction of that surface as you collide with it (through running or jumping). Pressing the opposite direction or the jump button will cause your character to fall. If the player has legs whilst holding onto wall handholds, they can wall jump away from the wall. If the player has legs whilst holding onto roof handholds, they can press "Spacebar" to drop their legs, which can be useful for antagonising enemies or activating buttons below. The player cannot perform either of these tasks simultaneously, or whilst using an arm component's special ability.
 
 Only the Cannon arms will be unable to perform these tasks, allowing us to limit the player's combat capabilities to certain areas, and prevent them from using aggression to bypass more puzzle or platform-centric aspects of the level.
 
@@ -11,7 +11,7 @@ When equipped with arms that have an active ability, and whilst away from a box,
 <br>
 
 **Artillery**<br>
-https://cdn.discordapp.com/attachments/563348503284416533/574100003719479316/Artillery.jpg
+![](https://cdn.discordapp.com/attachments/563348503284416533/574100003719479316/Artillery.jpg)
 _Can be used to pick up objects and climb handholds._<br>
 Clicking and holding the left click button causes the arms to fold up over your head, and your legs to lock in place. You can then aim your arms (which have combined to become an artillery barrel containing your head). The barrel will angle towards your mouse, and a dotted line detailing the path of motion (accounting for the arc caused by gravity) of the head when it is fired will show (slowly fading with distance). If another key is pressed, the form will revert back to normal, otherwise, clicking the mouse button again will fire your head along the prescribed path, effectively detaching the legs and arms from the player controller.<br>
 
