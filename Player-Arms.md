@@ -11,6 +11,7 @@ When equipped with arms that have an active ability, and whilst away from a box,
 <br>
 
 **Artillery**<br>
+https://cdn.discordapp.com/attachments/563348503284416533/574100003719479316/Artillery.jpg
 _Can be used to pick up objects and climb handholds._<br>
 Clicking and holding the left click button causes the arms to fold up over your head, and your legs to lock in place. You can then aim your arms (which have combined to become an artillery barrel containing your head). The barrel will angle towards your mouse, and a dotted line detailing the path of motion (accounting for the arc caused by gravity) of the head when it is fired will show (slowly fading with distance). If another key is pressed, the form will revert back to normal, otherwise, clicking the mouse button again will fire your head along the prescribed path, effectively detaching the legs and arms from the player controller.<br>
 
