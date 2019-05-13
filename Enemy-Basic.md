@@ -17,7 +17,7 @@ _**STRETCH GOAL**_
 We could potentially add mirror level mechanic later, where the laser can reflect off of elements of the environment, so the player needs to note which directions the laser will come at them from, or potentially move elements of the environment to set up a path for the laser to reach a power cell.
 
 
-**Bladebot**<br>
+**Bladebot (placeholder art)**<br>
 ![](https://media.discordapp.net/attachments/563348503284416533/577358334626365440/Bladebot.jpg)
 <br>
 Bladebots are hovering drones in centre of circular sawblades. They will have a laser from their centre pointed in either one direction, or in two opposite directions. If anything passes through the laser, it will accelerate forwards to a designated point. It may then either stay in that spot, or slowly reverse back to its original position.
