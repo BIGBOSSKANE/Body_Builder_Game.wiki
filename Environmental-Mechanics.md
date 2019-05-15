@@ -57,6 +57,8 @@ After the first district, Porter, your transport companion will be used to signi
 
 **Fans**<br>
 These spawn air current projectiles that move perpendicular to the motion of the fan's blades. The air currents will push debris, the player and cubes forcefully in the direction they are travelling, by an amount greater than gravity. Fans will be the main method for the character to recover after falling off a ledge to the lower part of a level, without the required parts. While in the air current of a fan, the player will not be able to jump (unless it is a horizontal air current and they are on the ground), however, they can throw a box into the air currents, and since boxes do not rotate, it can act as a floating platform (we could potentially even code it so that boxes automatically magnetise to the central spot above the fan, and then lock in position at the max height, to create consistency).<br>
+_Fan Level concept_ - The player is faced by a massive pit in front of the end goal. Along the bottom of the pit, there are 5 fans pointed upwards. They try to use the air currents to get across, but can't quite make it. Instead, they will have to double-back, and push a box on the ground floor (beneath the starting point) onto the first fan, where it will then act as a platform for them to ascend to the upper reaches of the level. Once up there, the player will have to complete several puzzles with the intent of dropping boxes down into the pit of fans, to continue building platforms to the end of the leve.
+<br>
 
 **Gates**<br>
 These doors only open once activated by a button or energy cell.<br>
