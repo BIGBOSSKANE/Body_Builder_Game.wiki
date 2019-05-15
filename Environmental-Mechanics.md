@@ -49,14 +49,14 @@ These scraps of metal attract Gyre robots, they are produced by destroyed enemy 
 Doors manipulated by buttons and power cells. They can slide up, down, left, right, or swing on a hinge. Enemies caught beneath a closing door are destroyed (or in the case of a boss, damaged).<br>
 Doors will primarily be used to force the player to explore and experiment with levels of the environment. However, there are alternative uses. In the case of two parallel passages (one on top of the other), a vertical sliding door can be used to always block one of the passages, or whilst raised, act as a jumping platform in the area above the lower passage. Hinge joints can be used in a similar way, as both doors, but also platforms to jump from.
 
-**Electrified Ground**<br>
+**Electrified Panels**<br>
 This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head.<br>
 
 **Elevator**<br>
 After the first district, Porter, your transport companion will be used to signify the end and beginning of most levels. Entering the elevator at the start of the level and pressing up will cause you to return to the overworld. Entering the elevator at the end of the level will automatically snap you to an animation of the elevator either ascending or descending and end the level, moving to the next one if there are more left in the district. Potentially the camera could zoom in on the player, and a loading screen could play out in the elevator, before the camera zooms out on the next level.<br>
 
 **Fans**<br>
-These spawn air current projectiles that move perpendicular to the motion of the fan's blades. The air currents will push debris, the player and cubes forcefully in the direction they are travelling, by an amount greater than gravity.<br>
+These spawn air current projectiles that move perpendicular to the motion of the fan's blades. The air currents will push debris, the player and cubes forcefully in the direction they are travelling, by an amount greater than gravity. Fans will be the main method for the character to recover after falling off a ledge to the lower part of a level, without the required parts. While in the air current of a fan, the player will not be able to jump (unless it is a horizontal air current and they are on the ground), however, they can throw a box into the air currents, and since boxes do not rotate, it can act as a floating platform (we could potentially even code it so that boxes automatically magnetise to the central spot above the fan, and then lock in position at the max height, to create consistency).<br>
 
 **Gates**<br>
 These doors only open once activated by a button or energy cell.<br>
