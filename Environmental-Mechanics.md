@@ -42,6 +42,8 @@ This is a small podium that acts as a checkpoint Whenever you step on it, it sav
 Moves debris, enemies, the player character and cubes in the direction that the conveyor belt spins.<br>
 
 **Damaged Floor**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512537239420929/Damaged_Floor.jpg)
+<br>
 These blocks of the ground look cracked and broken. The player can use the Ground Breaker legs or a Banshee beam to destroy it.<br>
 
 **Debris**<br>
@@ -52,33 +54,51 @@ Doors manipulated by buttons and power cells. They can slide up, down, left, rig
 Doors will primarily be used to force the player to explore and experiment with levels of the environment. However, there are alternative uses. In the case of two parallel passages (one on top of the other), a vertical sliding door can be used to always block one of the passages, or whilst raised, act as a jumping platform in the area above the lower passage. Hinge joints can be used in a similar way, as both doors, but also platforms to jump from.
 
 **Electrified Panels**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512527093268480/Electrified_Panel.jpg)
+<br>
 This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head. Until this visual asset is ready for use, we will use red triangles protruding from the surface, as they are commonly associated with danger in video games. Boxes placed on these panels will explodes. So whereas spikes act as both a barrier, and a puzzle element (where players can build stepping stones with boxes, the electrified panels are an impassible barrier, that will require the player to find another route.<br>
 
 **Elevator**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512533623799819/Elevator.jpg)
+<br>
 After the first district, Porter, your transport companion will be used to signify the end and beginning of most levels. Entering the elevator at the start of the level and pressing up will cause you to return to the overworld. Entering the elevator at the end of the level will automatically snap you to an animation of the elevator either ascending or descending and end the level, moving to the next one if there are more left in the district. Potentially the camera could zoom in on the player, and a loading screen could play out in the elevator, before the camera zooms out on the next level.<br>
 
 **Fans**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512527009251338/Fan.jpg)
+<br>
 These spawn air current projectiles that move perpendicular to the motion of the fan's blades. The air currents will push debris, the player and cubes forcefully in the direction they are travelling, by an amount greater than gravity. Fans will be the main method for the character to recover after falling off a ledge to the lower part of a level, without the required parts. While in the air current of a fan, the player will not be able to jump (unless it is a horizontal air current and they are on the ground), however, they can throw a box into the air currents, and since boxes do not rotate, it can act as a floating platform (we could potentially even code it so that boxes automatically magnetise to the central spot above the fan, and then lock in position at the max height, to create consistency).<br>
 _Fan Level concept_ - The player is faced by a massive pit in front of the end goal. Along the bottom of the pit, there are 5 fans pointed upwards. They try to use the air currents to get across, but can't quite make it. Instead, they will have to double-back and push a box on the ground floor (beneath the starting point) onto the first fan, where it will then act as a platform for them to ascend to the upper reaches of the level. Once up there, the player will have to complete several puzzles with the intent of dropping boxes down into the pit of fans, to continue building platforms to the end of the level.
 <br>
 
 **Grapple Tether Points**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512527613231105/Grapple_Tetherpoint.jpg)
+<br>
 These dots provide targets for the Grappler Arms to fire their tether shot at. Once tethered, the player can swing from these.<br>
 
 **Handholds**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512525684113408/Climbable_Wall.jpg)
+<br>
 These allow the player character to climb walls. They will sit on panels that run along the surface of the wall or ceiling, contrasting against it (usually light against a dark wall). The handholds themselves will be small and abundant so we won't need to line up the character's hands perfectly with them..<br>
 
 **Moving Platforms (single platforms to chunks)**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512529542610944/Moving_Platform.jpg)
+<br>
 These platforms move back and forth along a path laid out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level.<br>
 
 **Power Cells**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512535314235418/Power_Cell.jpg)
+<br>
 These batteries require powerful beams of energy to be charged. They will appear to be glass, metal-capped cylinders with a black lightning bolt etched on their front. Once charged, they glow yellow, blue or orange (based on the source that charged them... which does not have any impact of the mechanical effect), and activate all environmental features connected by cables permanently. The only way to source the energy to charge them is from the beam attack of a [Banshee](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Basic).<br>
 
 _Overcharged Power Cells_<br>
 Some Power Cells already contain corrputed energy, appearing to contain a green liquid, with green lightning surging along their surfaces. These Power Cells explode when charged like a normal Power Cell, destroying all destructible environment, enemies, and player parts in their radius (about 3 times the player's height). These will potentially see use in boss fights, as cores that need to be destroyed to damage the boss.<br>
 
 **Sawblades**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512541005774849/Sawblades.jpg)
+<br>
 These blades move back and forwards along a path defined by a groove, or rotating mechanical arms. If the player comes in contact with a saw blade, they will be killed.<br>
 
 **Spike Pit**<br>
+![](https://cdn.discordapp.com/attachments/566909986064564231/578512543547523075/Spike_Pit.jpg)
+<br>
 A pit of exposed spikes that will kill the player on contact. Dropping a crate onto the spikes can create a platform (turning it into a suspended static object). Alternatively, rolling over it with the head's Spear Augment will also allow the player to pass unharmed.<br>
