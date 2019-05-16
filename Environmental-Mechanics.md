@@ -45,7 +45,7 @@ Moves debris, enemies, the player character and cubes in the direction that the 
 These blocks of the ground look cracked and broken. The player can use the Ground Breaker legs or a Banshee beam to destroy it.<br>
 
 **Debris**<br>
-These scraps of metal attract Gyre robots, they are produced by destroyed enemy robots.<br>
+These scraps of metal attract Gyre robots, they are produced by destroyed boxes and enemy robots. For debris, we should just get the different parts of each destroyed object, add some scorch marks, and cut along some of the edges with a lasso tool to make them rough.<br>
 
 **Door**<br>
 Doors manipulated by buttons and power cells. They can slide up, down, left, right, or swing on a hinge. Enemies caught beneath a closing door are destroyed (or in the case of a boss, damaged).<br>
