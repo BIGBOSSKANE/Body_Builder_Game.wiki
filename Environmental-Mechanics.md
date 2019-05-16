@@ -14,10 +14,10 @@ Boxes can also begin, or be placed or pushed into corners. Without arms, they th
 **Button**<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577371498411720733/Buttons.jpg)
 <br>
-Each button is as wise as the character is tall, and comprised of a grey outer ring (up to the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
+Each button is as wide as the character is tall, and comprised of a grey outer ring (up to the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
 When the player's legs or torso, or a cube is placed on a button, it will activate. Some buttons are different, using yellow and black diagonal stripes instead of the metal ring (in the same way that heavy boxes are indicated), these can only be triggered by heavy boxes. 
 
-Each button has a specific colour and is linked to a door, fan, conveyor belt, or another mechanical level element by a cable (which has a matching coloured light indicator above or adjacent to it), and when activated, will trigger that element, and cause both the button and cable to glow. Typically, green lights are linked to doors, blue lights are linked to fans, whilst orange and red lights may be linked to hazards like sawblades and electrified ground.
+Each type of button has a specific colour and is linked to a door, fan, conveyor belt, or another mechanical level element by a cable (which has a matching coloured light indicator above or adjacent to it), and when activated, will trigger that element, and cause both the button and cable to glow. Red buttons are switches, blue buttons are pressure pads, and green buttons are timers.
 
 There are 3 different types of buttons, each with their own activation requirements.<br>
 
