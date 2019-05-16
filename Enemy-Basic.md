@@ -37,4 +37,4 @@ Visual Design: Rounded edge rectangle for the top part, with an extruded (vertic
 
 **Porterbot**<br>
 ![](https://media.discordapp.net/attachments/563348503284416533/570395240377352205/Porter_Bot.jpg?width=1289&height=725)
-These small helicopter drones move around the level carrying boxes, along scripted, looping paths. Jumping on them from above will kill the player as they hit the helicopter blades. Shooting it will destroy it and cause it to drop its cargo. Larger porterbots will carry platforms suspended by ropes, allowing the player to jump on board and take a ride.<rb>
+These small helicopter drones move around the level carrying boxes, along scripted, looping paths. Jumping on them from above will kill the player as they hit the helicopter blades. Shooting it will destroy it and cause it to drop its cargo. Larger porterbots will carry platforms suspended by ropes, allowing the player to jump on board and take a ride. They are non-aggressive and will not attack the player.<rb>
