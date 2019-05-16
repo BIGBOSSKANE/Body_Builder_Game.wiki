@@ -21,14 +21,14 @@ Each type of button has a specific colour and is linked to a door, fan, conveyor
 
 There are 3 different types of buttons, each with their own activation requirements.<br>
 
-_Pressure Buttons_<br>
-These buttons only activate while there is a weight on them. As soon as the weight is removed, they instantaneously deactivate. They have 4 springs along their front sides, and a horizontal glass tube, containing a large spring coil in the front-centre of their design.<br>
+_Pressure Buttons (blue)_<br>
+These buttons only activate while there is a persistent weight on them. As soon as the weight is removed, they instantaneously deactivate. They have 4 springs along their front sides, and a horizontal glass tube, containing a large spring coil in the front-centre of their design.<br>
 
-_Switch Buttons_<br>
-These buttons have permanent effects. For instance, standing on the button could open a door. Once you have left the button, the door will remain open (even if there is nothing still on the button). If you move back over the button after leaving it, the door will close and stay closed. These buttons have a single light on their front-centre, which lights up in their colour while the button is activated.<br>
+_Switch Buttons (red)_<br>
+These buttons are activated by any weight or physical projectiles. Once activated, they remain activated (even if there is nothing still on the button) until struck by another weight or physical projectile. They have a single light on their front-centre, which lights up while the button is active.<br>
 
-_Timer Buttons_<br>
-These buttons can be activated by any weight or physical projectiles, but only remain active for a set limit of time. Removing the weight or physical projectile from the Timer Button has no effect once it has started counting down, though reapplying it will reset the countdown timer. If you leave the weight on the Timer Button, it will remain activated. Once the countdown timer has finished, the button will deactivate. The timer is indicated by 5 light indicators in a row along its front. When the button is first activated, they all flash white once and then stay white. Every 5th of the countdown (which can vary in length between button), one of the lights goes out (after flickering for a few moments prior). Throughout the countdown, an accelerating, loudening ticking sound will play.<br>
+_Timer Buttons (green)_<br>
+These buttons are activated by any weight or physical projectiles. Once activated, and there is no remaining force applied to the button, they only remain activated for a limited amount of time (if you leave a box on a timer button, it won't start counting down until it is removed). Any application of weight or force to the button will immediately reset the timer. As the timer counts down, an accelerating and loudening ticking sound will play, and a number display on their front will count down.<br>
 
 **Cable**<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577384642362081301/Cable.jpg)
