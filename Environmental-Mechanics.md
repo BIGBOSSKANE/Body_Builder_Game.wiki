@@ -62,9 +62,6 @@ These spawn air current projectiles that move perpendicular to the motion of the
 _Fan Level concept_ - The player is faced by a massive pit in front of the end goal. Along the bottom of the pit, there are 5 fans pointed upwards. They try to use the air currents to get across, but can't quite make it. Instead, they will have to double-back, and push a box on the ground floor (beneath the starting point) onto the first fan, where it will then act as a platform for them to ascend to the upper reaches of the level. Once up there, the player will have to complete several puzzles with the intent of dropping boxes down into the pit of fans, to continue building platforms to the end of the level.
 <br>
 
-**Gates**<br>
-These doors only open once activated by a button or energy cell.<br>
-
 **Grapple Tether Points**<br>
 These dots provide targets for the Grappler Arms to fire their tether shot at. Once tethered, the player can swing from these.<br>
 
