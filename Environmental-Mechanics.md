@@ -91,7 +91,7 @@ These platforms move back and forth along a path laid out by a groove set into t
 These batteries require powerful beams of energy to be charged. They will appear to be glass, metal-capped cylinders with a black lightning bolt etched on their front. Once charged, they glow yellow, blue or orange (based on the source that charged them... which does not have any impact of the mechanical effect), and activate all environmental features connected by cables permanently. The only way to source the energy to charge them is from the beam attack of a [Banshee](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Basic).<br>
 
 _Overcharged Power Cells_<br>
-Some Power Cells already contain corrputed energy, appearing to contain a green liquid, with green lightning surging along their surfaces. These Power Cells explode when charged like a normal Power Cell, destroying all destructible environment, enemies, and player parts in their radius (about 3 times the player's height). These will potentially see use in boss fights, as cores that need to be destroyed to damage the boss.<br>
+Some Power Cells already contain corrupted energy, appearing to contain a green liquid, with green lightning surging along their surfaces. These Power Cells explode when charged like a normal Power Cell, destroying all destructible environment, enemies, and player parts in their radius (about 3 times the player's height). These will potentially see use in boss fights, as cores that need to be destroyed to damage the boss.<br>
 
 **Sawblades**<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512541005774849/Sawblades.jpg)
