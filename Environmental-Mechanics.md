@@ -50,6 +50,8 @@ These blocks of the ground look cracked and broken. The player can use the Groun
 These scraps of metal attract Gyre robots, they are produced by destroyed boxes and enemy robots. For debris, we should just get the different parts of each destroyed object, add some scorch marks, and cut along some of the edges with a lasso tool to make them rough.<br>
 
 **Door**<br>
+![](https://cdn.discordapp.com/attachments/563348503284416533/578568084374159393/20190516_210231.jpg)
+<br>
 Doors manipulated by buttons and power cells. They can slide up, down, left, right, or swing on a hinge. Enemies caught beneath a closing door are destroyed (or in the case of a boss, damaged).<br>
 Doors will primarily be used to force the player to explore and experiment with levels of the environment. However, there are alternative uses. In the case of two parallel passages (one on top of the other), a vertical sliding door can be used to always block one of the passages, or whilst raised, act as a jumping platform in the area above the lower passage. Hinge joints can be used in a similar way, as both doors, but also platforms to jump from.
 
