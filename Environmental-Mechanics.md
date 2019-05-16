@@ -84,4 +84,4 @@ Some Power Cells already contain corrputed energy, appearing to contain a green 
 These blades move back and forwards along a path defined by a groove. If the player comes in contact with a saw blade, they will be killed.<br>
 
 **Spike Pit**<br>
-A pit of exposed spikes that will kill the player on contact. Dropping a crate onto the spikes can create a platform. Alternatively, rolling over it with the head's Spear Augment will also allow the player to pass unharmed.<br>
+A pit of exposed spikes that will kill the player on contact. Dropping a crate onto the spikes can create a platform (turning it into a suspended static object). Alternatively, rolling over it with the head's Spear Augment will also allow the player to pass unharmed.<br>
