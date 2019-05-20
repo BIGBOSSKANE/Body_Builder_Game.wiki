@@ -1,11 +1,11 @@
 The gamer playing through Bodybuilders should feel a sense of adaptive learning and mastery. Their modular character has the capacity to pick up and drop components and upgrades which can help or hinder their progress, and they must use these alongside some platforming skills navigate puzzling levels.
 
 ____
-# Entering the Game
+## Entering the Game
 The player will be met by a fairly minimalist menu screen, featuring a central column of options in sleek white text, against a black silhouetted background of a city in a colourful sunset. If they don't have a save file yet, the largest option will be "New Game", but they will also be able to access settings to alter the volume and audio mixing, and the quit button to leave. A "Load Game" option will be there but greyed out on the first time the game is opened, but if the player has a save file, it will swap positions and sizes with the "New Game" button, allowing the player to quickly get back into their game.
 
 ____
-# The Overworld
+## The Overworld
 The first time a player starts a game, it will open immediately to the start cinematic, and move on to the gameplay. However, whenever a player loads the game, exits from a level to the level select, or completes a district, they will be moved to this screen.
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577364485736497202/Overworld.jpg)
 <br>
@@ -17,7 +17,7 @@ Buttons used to navigate back to the main screen, and the settings screen will b
 Pressing the side arrow key at the edge of the line of rings, will swipe the screen to the next district, with its own colour scheme and unique silhouetted city design.
 
 ____
-#In Game Experience
+## In Game Experience
 The game's central mechanic is the novel feature of detachable limbs. The player is just a robot head, but they can attach to arms or legs to gain increased mobility, climbing and carrying abilities. While these features alone can be used to create a suite of early levels, players will be continually introduced to more complex interactions and abilities.
 
 Eventually, they will come across augmented parts, which will unlock entirely new puzzle elements and ways to navigate through each level. Each District will have a core focus of one unique set of arms, and one set of legs, which will be incorporated into most of the levels so as to allow the player to advance to mastery with each. A focus on these tailored puzzles, however, should not mean that previous upgrades are excluded. Each upgrade should appear at least once in every ten consecutive levels so that the player does not forget how to use it.
