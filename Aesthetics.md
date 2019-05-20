@@ -1,0 +1,1 @@
+The art style will be a mixture of pixel and cartoon art, with dark environments lit with vibrant colours.
