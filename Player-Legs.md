@@ -3,6 +3,7 @@ With legs, you gain access to the character's full jumping potential but also be
 <br>
 
 **Afterburners**<br>
+![](https://media.discordapp.net/attachments/563348503284416533/605606642972753925/Afterburners.jpg?width=1460&height=822)
 While these legs are equipped, your jump capacity increases to 2, allowing you to jump once more while in the air.<br>
 
 **Basic**<br>
