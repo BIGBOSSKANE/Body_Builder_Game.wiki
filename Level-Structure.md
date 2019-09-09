@@ -1,7 +1,7 @@
 Things to keep in mind while designing levels: <br>
-* Make sure that the player can't get through an area by ejecting if the challenge is supposed to be more difficult, or if they require the part later on
-*These levels are set up primarily to teach new mechanics in an order that I think makes sense. Obviously, we would need to test to see if players understand as they go.
-*You can add levels between these, but make sure not to include mechanics that have not been introduced yet
+* Make sure that the player can't get through an area by ejecting if the challenge is supposed to be more difficult, or if they require the part later on.
+* These levels are set up primarily to teach new mechanics in an order that I think makes sense. Obviously, we would need to test to see if players understand as they go.
+* You can add levels between these, but make sure not to include mechanics that have not been introduced yet.
 <br> <br>
  
 Level 1: <br>
