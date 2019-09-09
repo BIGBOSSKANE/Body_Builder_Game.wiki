@@ -24,7 +24,6 @@ Level 3:
 * Platforming with head, then arms, then gaining legs
 * Introduction to gyres
   * Need to bounce on a gyre head to get over a ledge
-<br>
 * Puzzle:
   * The player must cross a chasm, open a door on the other side, and then climb a ladder to the level's end
   * The pressure button used to open the door is at the bottom of the chasm, and there is a path leading back up along the left (using pass-through platforms)
