@@ -16,8 +16,8 @@ Level 2: <br>
 * Introduce arms
 * Introduce climbing
 * Introduce boxes and picking up boxes
- * This will be used initially as a platform to get to a higher level (no eject required)
- * The second will be used with the introduction of pressure pads
+  * This will be used initially as a platform to get to a higher level (no eject required)
+  * The second will be used with the introduction of pressure pads
 <br> <br>
  
 Level 3:
