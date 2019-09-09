@@ -2,8 +2,8 @@
 One of each of these powerful enemies resides in each district of the overworld. They may appear from time to time throughout the levels in their district but will be unkillable, until the final confrontation at the end of the district's final level, in which the player must destroy the boss to complete the district.<br>
 
 
-![](https://cdn.discordapp.com/attachments/563316860276310027/615357094501023755/Bladebot_Edgelord.jpg)
 **Bladebot Edgelord**<br>
+![](https://cdn.discordapp.com/attachments/563316860276310027/615357094501023755/Bladebot_Edgelord.jpg)<br>
 This large bladebot has three auxiliary spinning blades rotating around its core, connected to the centre by metal bars. The interior of the larger, central circular sawblade contains spinning clockwork cogs to give it more detail and set it further apart from the basic bladebots. All of the circular saw blades are always spinning, but when it begins to move, they spin faster, and the three outer blades quickly begin rotating around it.<br>
 
 The Bladebot Edgelord destroys any object it hits, except for the solid walls lining the playable area. When it collides with one of these, it will get stuck for a brief moment, wrenching itself free but losing one of the outer blades in doing so. In this way, the outer blades will represent it's bonus health, with it dying once it strikes a wall after all of the blades have been destroyed (4th wall collision). <br>
