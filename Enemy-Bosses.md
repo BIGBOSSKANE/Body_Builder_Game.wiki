@@ -1,6 +1,17 @@
 ### Bosses
 One of each of these powerful enemies resides in each district of the overworld. They may appear from time to time throughout the levels in their district but will be unkillable, until the final confrontation at the end of the district's final level, in which the player must destroy the boss to complete the district.<br>
 
+**Bladebot Edgelord**<br>
+This large bladebot has three auxiliary spinning blades rotating around its core, connected to the centre by metal bars. The interior of the larger, central circular sawblade contains spinning clockwork cogs to give it more detail and set it further apart from the basic bladebots. All of the circular saw blades are always spinning, but when it begins to move, they spin faster, and the three outer blades quickly begin rotating around it.<br>
+
+The Bladebot Edgelord destroys any object it hits, except for the solid walls lining the playable area. When it collides with one of these, it will get stuck for a brief moment, wrenching itself free but losing one of the outer blades in doing so. In this way, the outer blades will represent it's bonus health, with it dying once it strikes a wall after all of the blades have been destroyed (4th wall collision). <br>
+
+The Bladebot Edgelord will not use raycast detection against the player like other bladebots. It instead will follow a predefined path with predetermined timing. The player will need to platform and puzzle their way through an s-bending corridor, keeping ahead of the bladebot the whole time. The boss fight/chase will end at the top of the final turn, where the boss has run out of auxiliary blades and gets stuck in the ceiling. <br>
+
+
+
+
+
 **Porter - The Lift**<br>
 This robot is malfunctioning in the warehouse facility that the player enters in District 1. Throughout the arena it is in, there are several tracks built into the walls. The Lift can only travel along these and has three cannons on it that fire at the player. The lift can only rotate 90 degrees on certain intersections that have a spinner. The player must chase the lift and stay on the side without a cannon, to do as much damage as possible without the risk of getting hit. The lift will move further throughout the level when it takes enough damage to reach its threshold.<br>
 After the player defeats Porter, he continues to act insane, but allies himself with the player, shifting consciousness between elevators throughout the Districts to act as the player's entrance and exit points to each level.<br>
