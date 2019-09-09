@@ -30,8 +30,12 @@ These hovering drones patrol back and forwards along a scripted path. They have 
 
 **Gyre (Cleaning Beyblade)**<br>
 ![](https://media.discordapp.net/attachments/563348503284416533/570395141387583501/Gyre.jpg?width=1289&height=725)
-These spinning top robots are low to the ground, have sawblade edges which will damage the player, and a flat top which, when jumped on, gives the player a large upwards boost. These robots move on a looping path along a flat surface, stopping at ledges or walls to move in the opposite direction. If two collide with each other, one will jump on the head of the other, stacking to become a column that can keep building upwards (with the larger stack jumping on top of the smaller stack each time). Large columns like this allow the player to create much higher jumping platforms and allow them to reach new heights.<br>
-These robots are stationed throughout the districts as cleaners, and are deployed from cleaning modules throughout the level. If debris falls near a cleaning module, it will begin to deploy Gyres continuously. If debris falls near a Gyre, it will change its course to move towards the debris. The player can kill a Gyre by shooting its top with the Cannon arms or jumping on them with Groundbreaker legs.<br>
+These spinning top robots are low to the ground, have sawblade edges which will damage the player, and a flat top which, when jumped on, gives the player a large upwards boost. These robots move on a looping path along a flat surface, stopping at ledges or walls to move in the opposite direction. <br>
+
+Optional Increased Complexity: If two collide with each other, one will jump on the head of the other, stacking to become a column that can keep building upwards (with the larger stack jumping on top of the smaller stack each time). Large columns like this allow the player to create much higher jumping platforms and allow them to reach new heights.<br>
+
+These robots are stationed throughout the districts as cleaners and are deployed from cleaning modules throughout the level. If debris falls near a cleaning module, it will begin to deploy Gyres continuously. If debris falls near a Gyre, it will change its course to move towards the debris. The player can kill a Gyre by shooting its top with the Cannon arms or jumping on them with activated Groundbreaker legs.<br>
+
 Visual Design: Rounded edge rectangle for the top part, with an extruded (vertically symmetrical) trapezium on top which acts as the jump boost. We can also have a police siren on top that activates if it sees the player or debris on the ground.  The bottom should be a circle on another layer, and the top should tilt over it as it is moving, as it leans into the motion. Spinning blades will be in the centre of the upper body, extruding outwards.
 
 
