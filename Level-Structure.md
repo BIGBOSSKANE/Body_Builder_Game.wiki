@@ -30,6 +30,7 @@ Level 3: <br>
   * The chasm is too large to jump over without ejecting, so the player must just with a full-body, and eject their legs in mid-air, causing the legs to fall onto the pressure button, and opening the door
   * The player can then climb the ladder at the end using their arms
 <br> <br>
+
 Level 4: <br>
 Level 4 will largely be about introducing kinetic map features 
 A lot of challenges should involve seeing several split pathways throughout the level. Each time, the shorter path ends with a button, necessary for opening up a door or activating a fan or elevator to continue progressing. <br>
