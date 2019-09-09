@@ -16,8 +16,9 @@ Level 2: <br>
 * Introduce arms
 * Introduce climbing
 * Introduce boxes and picking up boxes
-** This will be used initially as a platform to get to a higher level (no eject required)
-** The second will be used with the introduction of pressure pads
+ * This will be used initially as a platform to get to a higher level (no eject required)
+ * The second will be used with the introduction of pressure pads
+<br> <br>
  
 Level 3:
 •	Platforming with head, then arms, then gaining legs
@@ -109,3 +110,4 @@ o	As the player ascends through different horizontal floors, chased by the boss 
 o	The boss will disappear after a few encounters, giving the player a bit of breathing room.
 o	The boss will then return in an S-Bend section of the level, where it can now be damaged by colliding with the solid bounding walls of the level.
 o	After escaping the boss and letting it destroy itself, the player leaves through the top of the underground facility, escaping through the ground floor door to the world above.
+
