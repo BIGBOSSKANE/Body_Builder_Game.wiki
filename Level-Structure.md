@@ -41,6 +41,7 @@ A lot of challenges should involve seeing several split pathways throughout the 
 * Introduction to activatable elevators and fans using buttons
 * Introduction to conveyor belts
  <br> <br>
+
 Level 5: <br>
 * Platforming with full body
 * Need to carry boxes around for pressure pads to unlock fans, doors and elevators necessary for progressing
@@ -51,6 +52,7 @@ Level 5: <br>
   * The button is switch button, and each door is out of sync, so pressing the button opens the furthermost door, and closes the closest door
   * To get through, the player will need to drop a box on the conveyor belt, and move through the first door, then move through the second door before the box hits the pressure pad
 <br> <br>
+
 Level 6: <br>
 * Introduction to timed buttons
 * Bladebot corridor puzzles (with the time limit of timed buttons)
@@ -60,6 +62,7 @@ Level 6: <br>
 * Banshee platforming puzzle
   * Put platforms and walls between yourself and the banshee before it fires the death laser
 <br> <br>
+
 Level 7: <br>
 * Introduce powerlifter arms and energy cells
   * Position energy cells so that they block the laser from hitting you, and get charged
@@ -73,16 +76,19 @@ Level 7: <br>
   * This activates the door and causes the laser router above it to continue the laser through into the next room.
   * Do a few more puzzles which involve directing the laser to open the door
 <br> <br>
+
 Level 8: <br>
 * Introduce the deflector shield and laser networks
   * The player must redirect a banshee laser to a laser router, and then position themselves to use that laser to hit the next, and so on
  <br>
+
 ______________
  
 From here on, we can start using lasers as both help and hindrance.
 The player must redirect the laser to open pathways, but we can then use laser routing systems as laser obstacle courses
 ______________
 <br>
+
 Level 9: <br>
 * The player redirects a laser to a laser router above a door (like in level 7), letting it continue through to the next room
 * The player must then disconnect from the deflector shield arms to get through a small space
@@ -91,18 +97,21 @@ Level 9: <br>
   * Try to include an area where there are small platforms, with a continuous laser above and below
   * The player can't use the double jump quickly in this area without frying themselves on the top laser, so it will be about timing their jumps to get the most horizontal distance between platforms as possible
 <br> <br>
+
 Level 10:<br>
 * Introduce spider climb
   * Spider climb level as a template
   * Include arms and some box/laser problems in the middle
   * Bring back the laser grid jump puzzle towards the end, encouraging the player to ditch the arms for the mobility of the scaler augment head.
 <br> <br>
-Level 11:
+
+Level 11: <br>
 * Introduce hookshot augment for head
   * Simple hookshot platforming with bladebots and banshees occasionally
 * Hookshot augment with scaler augment
   * Kinetic puzzles where the player must optimise movement by timing each swing, fan and elevator perfectly
 <br> <br>
+
 Level 12: <br>
 * A brief revision of all skills learned so far
 * The player must then get through a few areas quickly, as the Bladebot Edgelord chases them down straight corridors (with spike pit cliffs on either side so that the boss flies off-screen rather than into a wall and taking damage).
