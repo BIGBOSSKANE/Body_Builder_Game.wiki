@@ -21,23 +21,23 @@ Level 2: <br>
 <br> <br>
  
 Level 3:
-•	Platforming with head, then arms, then gaining legs
-•	Introduction to gyres
-o	Need to bounce on a gyre head to get over a ledge
-•	Puzzle:
-o	The player must cross a chasm, open a door on the other side, and then climb a ladder to the level's end
-o	The pressure button used to open the door is at the bottom of the chasm, and there is a path leading back up along the left (using pass-through platforms)
-o	The chasm is too large to jump over without ejecting, so the player must just with a full-body, and eject their legs in mid-air, causing the legs to fall onto the pressure button, and opening the door
-o	The player can then climb the ladder at the end using their arms
- 
-Level 4:
+* Platforming with head, then arms, then gaining legs
+* Introduction to gyres
+  * Need to bounce on a gyre head to get over a ledge
+<br>
+* Puzzle:
+  * The player must cross a chasm, open a door on the other side, and then climb a ladder to the level's end
+  * The pressure button used to open the door is at the bottom of the chasm, and there is a path leading back up along the left (using pass-through platforms)
+  * The chasm is too large to jump over without ejecting, so the player must just with a full-body, and eject their legs in mid-air, causing the legs to fall onto the pressure button, and opening the door
+  * The player can then climb the ladder at the end using their arms
+<br>
+Level 4: <br>
 Level 4 will largely be about introducing kinetic map features 
 A lot of challenges should involve seeing several split pathways throughout the level. Each time, the shorter path ends with a button, necessary for opening up a door or activating a fan or elevator to continue progressing
-•	Platforming with head and legs
-•	Gain the afterburner legs
-•	Introduction t
-•	Introduction to elevators and fans
-o	Using fans for sinusoidal movement (landing at the bottom of each fan area so you can get the maximum amount of boost added to your vertical momentum)
+* Platforming with head and legs
+* Gain the afterburner legs
+* Introduction to elevators and fans
+  * Using fans for sinusoidal movement (landing at the bottom of each fan area so you can get the maximum amount of boost added to your vertical momentum)
 •	Introduction to activatable elevators and fans using buttons
 •	Introduction to conveyor belts
  
