@@ -105,9 +105,9 @@ Level 11:
 
 Level 12:
 * A brief revision of all skills learned so far
-  * The player must then get through a few areas quickly, as the Bladebot Edgelord chases them down straight corridors (with spike pit cliffs on either side so that the boss flies off-screen rather than into a wall and taking damage).
-  * As the player ascends through different horizontal floors, chased by the boss on each, they will be required to put their skills to the test, opening up pathways to stay ahead of the boss or ascend to the next floor and get out of its path.
-  * The boss will disappear after a few encounters, giving the player a bit of breathing room.
-  * The boss will then return in an S-Bend section of the level, where it can now be damaged by colliding with the solid bounding walls of the level.
-  * After escaping the boss and letting it destroy itself, the player leaves through the top of the underground facility, escaping through the ground floor door to the world above.
+* The player must then get through a few areas quickly, as the Bladebot Edgelord chases them down straight corridors (with spike pit cliffs on either side so that the boss flies off-screen rather than into a wall and taking damage).
+* As the player ascends through different horizontal floors, chased by the boss on each, they will be required to put their skills to the test, opening up pathways to stay ahead of the boss or ascend to the next floor and get out of its path.
+* The boss will disappear after a few encounters, giving the player a bit of breathing room.
+* The boss will then return in an S-Bend section of the level, where it can now be damaged by colliding with the solid bounding walls of the level.
+* After escaping the boss and letting it destroy itself, the player leaves through the top of the underground facility, escaping through the ground floor door to the world above.
 
