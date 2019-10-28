@@ -7,10 +7,10 @@
 <br>
 
 # Environmental Mechanics
-**Structures/Ground/Platforms** - Implemented<br>
+**Structures/Ground/Platforms** - Implemented Feature<br>
 As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
 
-**Box**<br>
+**Box** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577371492027727882/Box.jpg)
 <br>
 If we wish to have an aim and throw mechanic for the arms, we will require an upper torso sprite for the character holding the box, so that it can be animated to look and aim where the player controller is pointing.
@@ -37,39 +37,39 @@ These buttons are activated by any weight or physical projectiles. Once activate
 
 _Timer Buttons (green)_<br>
 These buttons are activated by any weight or physical projectiles. Once activated, and there is no remaining force applied to the button, they only remain activated for a limited amount of time (if you leave a box on a timer button, it won't start counting down until it is removed). Any application of weight or force to the button will immediately reset the timer. As the timer counts down and accelerating and loudening ticking sound will play.
-(Scrapped Feature) A and a number display on their front will count down (scrapped because this makes scaling the button very difficult, and having the sound play can feel more urgent than just showing the player the time.<br>
+(Scrapped Feature) A and a number display on their front will count down (scrapped because this makes scaling the button very difficult and having the sound play can feel more urgent than just showing the player the time.)<br>
 
-**Cable**<br>
+**Cable** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577384642362081301/Cable.jpg)
 <br>
-Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable.<br>
+Connects a button to a mechanism or hazard that is further away. This connection will be visually depicted by the path of the cable. This can involve just a collection of rectangles arranged to form a line linking the button to the object.<br>
 
-**Checkpoint/Cloner**<br>
-This is a small podium that acts as a checkpoint Whenever you step on it, it saves your part configuration, allowing them to respawn there instead of the start of the level if you die. The cloner does not save the state of level, only the player's parts, so they should be positioned between puzzles that don't directly connect to each other (in case the player respawns without a required component loadout that was available previously in the level).<br>
+**Checkpoint/Cloner** - Implemented Feature<br>
+This is a small podium that acts as a checkpoint. Whenever you step on it, it saves your part configuration, allowing them to respawn there instead of the start of the level if you die. The cloner does not save the state of level, only the player's parts, so they should be positioned between puzzles that don't directly connect to each other (in case the player respawns without a required component loadout that was available previously in the level).<br>
 
-**Conveyor Belt**<br>
+**Conveyor Belt** - Implemented Feature<br>
 Moves debris, enemies, the player character and cubes in the direction that the conveyor belt spins.<br>
 
-**Damaged Floor**<br>
+**Damaged Floor/Walls** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512537239420929/Damaged_Floor.jpg)
 <br>
-These blocks of the ground look cracked and broken. The player can use the Ground Breaker legs or a Banshee beam to destroy it.<br>
+These blocks of the ground look cracked and broken. The player can use the Ground Breaker legs or a Banshee beam or Saw bot charge to destroy it.<br>
 
-**Debris**<br>
+**Debris** - Optional Feature<br>
 These scraps of metal attract Gyre robots, they are produced by destroyed boxes and enemy robots. For debris, we should just get the different parts of each destroyed object, add some scorch marks, and cut along some of the edges with a lasso tool to make them rough.<br>
 
-**Door**<br>
+**Door** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/578568084374159393/20190516_210231.jpg)
 <br>
 Doors manipulated by buttons and power cells. They can slide up, down, left, right, or swing on a hinge. Enemies caught beneath a closing door are destroyed (or in the case of a boss, damaged).<br>
 Doors will primarily be used to force the player to explore and experiment with levels of the environment. However, there are alternative uses. In the case of two parallel passages (one on top of the other), a vertical sliding door can be used to always block one of the passages, or whilst raised, act as a jumping platform in the area above the lower passage. Hinge joints can be used in a similar way, as both doors, but also platforms to jump from.
 
-**Electrified Panels**<br>
+**Electrified Panels** - Core Feature (currently implemented as red spikes until an art asset is created)<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512527093268480/Electrified_Panel.jpg)
 <br>
-This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head. Until this visual asset is ready for use, we will use red triangles protruding from the surface, as they are commonly associated with danger in video games. Boxes placed on these panels will explodes. So whereas spikes act as both a barrier, and a puzzle element (where players can build stepping stones with boxes, the electrified panels are an impassible barrier, that will require the player to find another route.<br>
+This ground has exposed cables with visible lightning arcing across it. Coming into contact with this will instantly kill the player, even if they are rolling over it with the Spear Augment for their head. Until this visual asset is ready for use, we will use red triangles protruding from the surface, as they are commonly associated with danger in video games. Boxes placed on these panels will explode. So whereas spikes act as both a barrier and a puzzle element (where players can build stepping stones with boxes, the electrified panels are an impassable barrier, that will require the player to find another route.<br>
 
-**Elevator**<br>
+**End of Level Elevator** - Potential Feature<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512533623799819/Elevator.jpg)
 <br>
 After the first district, Porter, your transport companion will be used to signify the end and beginning of most levels. Entering the elevator at the start of the level and pressing up will cause you to return to the overworld. Entering the elevator at the end of the level will automatically snap you to an animation of the elevator either ascending or descending and end the level, moving to the next one if there are more left in the district. Potentially the camera could zoom in on the player, and a loading screen could play out in the elevator, before the camera zooms out on the next level.<br>
@@ -91,17 +91,17 @@ These dots provide targets for the Grappler Arms to fire their tether shot at. O
 <br>
 These allow the player character to climb walls. They will sit on panels that run along the surface of the wall or ceiling, contrasting against it (usually light against a dark wall). The handholds themselves will be small and abundant so we won't need to line up the character's hands perfectly with them..<br>
 
-**Moving Platforms (single platforms to chunks)**<br>
+**Elevators and Platforms (single platforms to chunks)** Implemented but buggy, avoid implementing from now<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512529542610944/Moving_Platform.jpg)
 <br>
-These platforms move back and forth along a path laid out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level.<br>
+These platforms move back and forth along a path laid out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level. They also have a slam feature, where they accelerate towards one end of their motion range, hurling the player and giving them a huge boost if they jump at the endpoint.<br>
 
-**Power Cells**<br>
+**Power Cells** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512535314235418/Power_Cell.jpg)
 <br>
-These batteries require powerful beams of energy to be charged. They will appear to be glass, metal-capped cylinders with a black lightning bolt etched on their front. Once charged, they glow yellow, blue or orange (based on the source that charged them... which does not have any impact of the mechanical effect), and activate all environmental features connected by cables permanently. The only way to source the energy to charge them is from the beam attack of a [Banshee](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Basic).<br>
+These batteries require powerful beams of energy to be charged. They will appear to be glass, metal-capped cylinders with a black lightning bolt etched on their front. Once charged, they glow yellow, blue or orange (based on the source that charged them... which does not have any impact of the mechanical effect), and activate all environmental features connected by cables permanently. The only way to source the energy to charge them is from the beam attack of a [Banshee](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Basic) or a Laser Router.<br>
 
-_Overcharged Power Cells_<br>
+_Overcharged Power Cells_ - Optional Feature<br>
 Some Power Cells already contain corrupted energy, appearing to contain a green liquid, with green lightning surging along their surfaces. These Power Cells explode when charged like a normal Power Cell, destroying all destructible environment, enemies, and player parts in their radius (about 3 times the player's height). These will potentially see use in boss fights, as cores that need to be destroyed to damage the boss.<br>
 
 **Sawblades**<br>
@@ -112,4 +112,4 @@ These blades move back and forwards along a path defined by a groove, or rotatin
 **Spike Pit**<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512543547523075/Spike_Pit.jpg)
 <br>
-A pit of exposed spikes that will kill the player on contact. Dropping a crate onto the spikes can create a platform (turning it into a suspended static object). Alternatively, rolling over it with the head's Spear Augment will also allow the player to pass unharmed.<br>
+A pit of exposed spikes that will kill the player on contact. You can get over it quite literally by simply jumping, or placing boxes and using those as platforms.<br>
