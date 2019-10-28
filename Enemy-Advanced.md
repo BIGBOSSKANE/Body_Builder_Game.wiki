@@ -2,6 +2,7 @@
 These enemies are not as common, and often have an area of the level custom-built for them. The player must defeat a miniboss before they can proceed.<br>
 
 **Guide:**<br>
+* Included Feature - This feature has been included<br>
 * Core Feature - This feature is a necessary aspect of the game<br>
 * Optional Feature - This feature is optional, and can be implemented later<br>
 * Conceptual Feature - This feature will need some work before it is ready to be implemented<br>
