@@ -96,6 +96,9 @@ These allow the player character to climb walls. They will sit on panels that ru
 <br>
 These platforms move back and forth along a path laid out by a groove set into the wall. The platform size varies from single blocks to entire chunks of the level. They also have a slam feature, where they accelerate towards one end of their motion range, hurling the player and giving them a huge boost if they jump at the endpoint.<br>
 
+**Laser Router** - Implemented Feature<br>
+These globes exist in the background and cannot collide with the player. When a charged laser hits one of them, they will store that charge, and use it to fire 1 to 2 beams in new directions, and potentially also trigger an object to activate. They can also be triggerred to do things when hit by the laser, like move back and forth, or rotate, creating moving laser threats for the player..<br>
+
 **Power Cells** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/566909986064564231/578512535314235418/Power_Cell.jpg)
 <br>
