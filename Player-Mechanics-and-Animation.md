@@ -55,7 +55,7 @@ As just a head, your character rolls around, gathering speed up to a certain lim
 **Scaler Augment**<br>
 Your head is capable of adhering to and rolling along any surface whilst not attached to any other limbs. You can jump once from a surface you have adhered to.
 
-**Pincushion Augment**<br>
+**Pincushion Augment** - Scrapped Feature<br>
 Instead of jumping, you can now press and hold "W" to expand spikes from your head, increasing the radius of your outer hitbox. This outer hitbox managed collisions but doesn't damage you, the only way to take damage is to have the central hitbox (the size of your head) take damage. This holds your central (primary) hitbox above the ground and allows you to traverse spikey floor.<br>
 
 ___
