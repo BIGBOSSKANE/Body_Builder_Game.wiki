@@ -8,7 +8,7 @@
 
 
 ### Basic Enemies
-These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
+These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris (Conceptual Feature).<br>
 
 **Banshee**<br>
 ![](https://media.discordapp.net/attachments/563348503284416533/574046199795941378/Banshee.jpg?width=1289&height=725)
