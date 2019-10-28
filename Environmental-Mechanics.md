@@ -7,7 +7,7 @@
 <br>
 
 # Environmental Mechanics
-**Structures**<br>
+**Structures/Ground/Platforms** - Implemented<br>
 As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
 
 **Box**<br>
@@ -16,10 +16,10 @@ As either flat or diagonal ground, or walls, this is the surface that the player
 If we wish to have an aim and throw mechanic for the arms, we will require an upper torso sprite for the character holding the box, so that it can be animated to look and aim where the player controller is pointing.
 
 Boxes are all squares that vary in size, from just smaller than the character's torso, to squares the height of the player. Small boxes can be picked up and placed by the character, provided they have arms. The player character can also push boxes (regardless of the number of components they have) with a force increasing by the player's number of components (and overall mass), and decreasing with larger boxes. Weighted boxes (with a black and yellow caution outline on them) are heavy, and so pushing them  is only half as effective as pushing a non-weighted box. You also cannot pick these boxes up except with the specialised Lifter arms. Large boxes cannot be lifted, and should use a shoving animation to indicate their mass.
-Boxes do not rotate, and can be used by the player as platforms from which to jump. Puzzle solutions may involve placing a box above a fan, and using it as a platform to reach heights above which the player could reach by just using the fan.
-Boxes can also begin, or be placed or pushed into corners. Without arms, they then become impossible to move. In this way we can set levels up so that the player can only use the box as a platform, and then later gain additional uses for it if they acquire arms. To prevent the player from getting stuck in a level by misplacing a box, walls that boxes aren't supposed to get stuck against should have short ledge in front of them (a quarter the height of a small block), so that the box stops against the ledge, and then the player can stand on the ledge and push it back away from the wall.<br>
+Boxes can be used by the player as platforms from which to jump. Puzzle solutions may involve placing a line of boxes in a field of fans and using them as mid-air stepping stones to jump between.
+Boxes can also spawn or be placed or pushed into corners. Without arms, they then become impossible to move. In this way we can set levels up so that the player can only use the box as a platform, and then later gain additional uses for it if they acquire arms. To prevent the player from getting stuck in a level by misplacing a box, walls that boxes aren't supposed to get stuck against should have short ledge in front of them (a quarter the height of a small block), so that the box stops against the ledge, and then the player can stand on the ledge and push it back away from the wall.<br>
 
-**Button**<br>
+**Button** - Implemented Feature<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577371498411720733/Buttons.jpg)
 <br>
 Each button is as wide as the character is tall, and comprised of a grey outer ring (up to the standard height of the character's heel), and a brightly coloured button on top (an ankle high).
@@ -36,7 +36,8 @@ _Switch Buttons (red)_<br>
 These buttons are activated by any weight or physical projectiles. Once activated, they remain activated (even if there is nothing still on the button) until struck by another weight or physical projectile. They have a single light on their front-centre, which lights up while the button is active.<br>
 
 _Timer Buttons (green)_<br>
-These buttons are activated by any weight or physical projectiles. Once activated, and there is no remaining force applied to the button, they only remain activated for a limited amount of time (if you leave a box on a timer button, it won't start counting down until it is removed). Any application of weight or force to the button will immediately reset the timer. As the timer counts down, an accelerating and loudening ticking sound will play, and a number display on their front will count down.<br>
+These buttons are activated by any weight or physical projectiles. Once activated, and there is no remaining force applied to the button, they only remain activated for a limited amount of time (if you leave a box on a timer button, it won't start counting down until it is removed). Any application of weight or force to the button will immediately reset the timer. As the timer counts down and accelerating and loudening ticking sound will play.
+(Scrapped Feature) A and a number display on their front will count down (scrapped because this makes scaling the button very difficult, and having the sound play can feel more urgent than just showing the player the time.<br>
 
 **Cable**<br>
 ![](https://cdn.discordapp.com/attachments/563348503284416533/577384642362081301/Cable.jpg)
