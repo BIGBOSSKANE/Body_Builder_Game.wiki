@@ -1,3 +1,11 @@
+**Guide:**<br>
+* Implemented Feature - This feature has been implemented into the game<br>
+* Core Feature - This feature is a necessary aspect of the game<br>
+* Optional Feature - This feature is optional, and can be implemented later<br>
+* Conceptual Feature - This feature will need some work before it is ready to be implemented<br>
+* Scrapped Feature - This feature should not be used, although aspects of it could be recycled<br>
+<br>
+
 # Player Arms
 ### Arms
 With just arms and a head, your character can now jump 2/5 the height of what you could with legs, but you are shorter and slightly slower than if you also had legs. Without legs, the base of your torso elevates slightly into your chest, and a ball bearing wheel pops out of the base of the abdomen (there is no overall height change to the character. Rather than the initial idea of using the arms as pseudo-legs, the ball bearing cuts animation required and allows them to retain all functionality without legs. Arm movement will be the same as when running, but slightly slower).
