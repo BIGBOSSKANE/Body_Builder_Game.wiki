@@ -1,3 +1,11 @@
+**Guide:**<br>
+* Implemented Feature - This feature has been implemented into the game<br>
+* Core Feature - This feature is a necessary aspect of the game<br>
+* Optional Feature - This feature is optional, and can be implemented later<br>
+* Conceptual Feature - This feature will need some work before it is ready to be implemented<br>
+* Scrapped Feature - This feature should not be used, although aspects of it could be recycled<br>
+<br>
+
 # Environmental Mechanics
 **Structures**<br>
 As either flat or diagonal ground, or walls, this is the surface that the player can walk, jump and collide on. Short diagonals can be used as ramps if the player is just a head or has the Powerslide legs.<br>
