@@ -1,6 +1,12 @@
 ### Minibosses
 These enemies are not as common, and often have an area of the level custom-built for them. The player must defeat a miniboss before they can proceed.<br>
 
+**Guide:**<br>
+* Core Feature - This feature is a necessary aspect of the game<br>
+* Optional Feature - This feature is optional, and can be implemented later<br>
+* Conceptual Feature - This feature will need some work before it is ready to be implemented<br>
+* Scrapped Feature - This feature should not be used, although aspects of it coul be recycled<br>
+
 **Artillery**<br>
 This robot is like a Banshee with spider legs, that can move along the ground to follow the player whilst aiming a laser at them. It will also fire three missiles into the air every ten seconds, which will then strike three separately telegraphed areas directly downwards from the top of the screen. Each shot will kill the player instantly. The only way to kill an artillery is to platform above it to dodge the laser while avoiding the missiles, and then use Cannon arms or Groundbreaker legs to hit it whilst the laser is on cooldown.<rb>
 
