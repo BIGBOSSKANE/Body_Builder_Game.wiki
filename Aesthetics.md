@@ -6,7 +6,7 @@ The art style will be a mixture of pixel and cartoon art, with dark environments
 ![](https://media.discordapp.net/attachments/563348503284416533/565843850799742997/132f0032edc4736c8a94e2e9611af4f4.gif)
 
 
-The levels will be dark with colourful ambience lights identifying which district they are.
+The levels will be dark with colourful ambience lights identifying which district they are. For more interesting visuals, tilemaps and environmental assets will have normal maps, allowing for 2D light to cast shadows on their surfaces.
 ![](https://media.discordapp.net/attachments/563348503284416533/565843890309955595/fsd.jpg)
 
 
