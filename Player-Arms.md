@@ -15,7 +15,7 @@ Most arms will also allow you to climb on surfaces with handholds, including bot
 
 Only the Cannon arms will be unable to perform these tasks, allowing us to limit the player's combat capabilities to certain areas, and prevent them from using aggression to bypass more puzzle or platform-centric aspects of the level.
 
-When equipped with arms that have an active ability, and whilst away from a box, you can aim using the cursor relative to the character controller, and use that ability by pressing the "Left Mouse Button". When connecting with other pieces, the arms have the second highest position-snap priority (that is, it will always snap above the position of any legs it comes in contact with).<br>
+When equipped with arms that have an active ability, and whilst away from a box, you can aim using the cursor relative to the character controller, and use that ability by pressing the "Left Mouse Button". When connecting with other pieces, the arms have the second-highest position-snap priority (that is, it will always snap above the position of any legs it comes in contact with).<br>
 <br>
 
 **Artillery** - Optional Feature<br>
@@ -47,4 +47,4 @@ While tethered, you also act as a lightning conductor to the target, so you can 
 **Shield** - Implemented Feature<br>
 ![](https://media.discordapp.net/attachments/563348503284416533/574046283275436032/Shield.jpg?width=1289&height=725)
 _Can be used to pick up objects and climb handholds._<br>
-Allows you to create a circular forcefield around you upon pressing the "RightMouse Button". While the shield is active, it absorbs environmental and [enemy](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics) laser fire and then redirects it in the direction of your cursor (both absorbing and emitting from the edge of the forcefield).
+Allows you to create a circular forcefield around you upon pressing the "Right Mouse Button". While the shield is active, it absorbs environmental and [enemy](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Enemy-Mechanics) laser fire and then redirects it in the direction of your cursor (both absorbing and emitting from the edge of the forcefield).
