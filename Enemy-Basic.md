@@ -1,3 +1,12 @@
+**Guide:**<br>
+* Implemented Feature - This feature has been implemented into the game<br>
+* Core Feature - This feature is a necessary aspect of the game<br>
+* Optional Feature - This feature is optional, and can be implemented later<br>
+* Conceptual Feature - This feature will need some work before it is ready to be implemented<br>
+* Scrapped Feature - This feature should not be used, although aspects of it could be recycled<br>
+<br>
+
+
 ### Basic Enemies
 These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
 
