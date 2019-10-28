@@ -1,4 +1,4 @@
-# Enemy Mechanics
+# Enemy Rankings
 ### Basic Enemies
 These enemies will show up regularly in levels, and will not only provide players with challenges in their journey but tools with which they can overcome other obstacles. When destroyed, they break up into parts and fall onto the floor as debris.<br>
 
