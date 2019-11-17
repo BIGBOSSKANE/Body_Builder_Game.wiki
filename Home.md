@@ -22,6 +22,18 @@ Our target audience is 10 to 40-year-olds who have had at least some prior exper
 
 ___
 
+___
+
+### Persona
+Michael - Male - 16 - Plays platformers proficiently on his PC and is looking for something different, but still in his comfort zone. Through Bodybuilder's attachment system, Michael will have access to a variety of ways to play, giving him plenty of unique platforming experiences, while adhering to the essence of the genre, as a game that lets the player use their mastery and build up flow as they race through the levels swiftly.
+
+Sarah - Female - 24 - Sarah likes strong narratives, but also cute characters. G1ZM0, the game's protagonist fits this role and acts as a point of stabilisation into a dark, yet hopeful narrative.
+
+Callum - Male 30 - Callum has always enjoyed adventure and arcade games. For him, Bodybuilders will condense the exploration and sometimes puzzling nature of the adventure genre, with the fast-paced and varied challenges of the arcade. While the core mechanics and rules of the game remain the same, he will always be able to find new and diverse ways to approach challenges.
+
+___
+
+
 ### Pages
 **The Game**<br>
 [Rules](https://github.com/BIGBOSSKANE/Body_Builder_Game/wiki/Rules)<br>
