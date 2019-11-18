@@ -12,3 +12,6 @@ The levels will be dark with colourful ambience lights identifying which distric
 
 For more mood-boarding, see:
 https://www.pinterest.com.au/Cittiepls/bbgame-level-design/
+
+
+Using darker foreground layers, we can fade the closest foreground to black, allowing an infinte expanse of darkness if the player uses scout mode at the edge of the map. (Sorry this hasn't been added here earlier, it was discussed during meetings though).
